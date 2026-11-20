@@ -165,7 +165,6 @@ export default function ProductCatalogSection() {
                   alt="IndiaMART Official Logo"
                   width={64}
                   height={45}
-                  priority
                   className="h-8 w-auto object-contain"
                 />
               </div>
@@ -210,7 +209,6 @@ export default function ProductCatalogSection() {
                     width={180}
                     height={42}
                     unoptimized
-                    priority
                     className="h-8 sm:h-9 w-auto object-contain select-none"
                   />
                 </a>

@@ -1,5 +1,3 @@
-'use client';
-
 import React from 'react';
 import Image from 'next/image';
 import { ExternalLink, MessageCircle } from 'lucide-react';
@@ -86,7 +84,6 @@ export default function LexustecSection() {
             fill
             sizes="100vw"
             className="object-cover object-center opacity-25 mix-blend-overlay"
-            priority
           />
           {/* Deep Primary Blue Gradient Overlay */}
           <div className="absolute inset-0 bg-gradient-to-r from-[#005e94] via-[#007CC2] to-[#005282] opacity-90" />
@@ -111,7 +108,6 @@ export default function LexustecSection() {
                 alt="Lexustec Cutting Tools (lexustec.com)"
                 width={280}
                 height={90}
-                priority
                 className="h-9 sm:h-14 w-auto object-contain drop-shadow-[0_4px_25px_rgba(0,0,0,0.35)]"
               />
             </a>

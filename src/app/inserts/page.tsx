@@ -1,9 +1,8 @@
 'use client';
 
-import React, { useState, useMemo, useEffect, Suspense } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
 import { 
   Search, 
   Filter, 
@@ -52,7 +51,6 @@ import {
 import { useRfq } from '@/context/RfqContext';
 
 function InsertsContent() {
-  const searchParams = useSearchParams();
   const { openRfqModal } = useRfq();
 
   // Search & Filter States
@@ -70,8 +68,9 @@ function InsertsContent() {
     setCurrentPage(1);
   }, [searchQuery, selectedMaterial, selectedCategory, selectedShape, itemsPerPage]);
 
-  // Read initial query params from URL if present
+  // Read initial query params from URL if present (read on the client so the page itself can be prerendered as static HTML for SEO)
   useEffect(() => {
+    const searchParams = new URLSearchParams(window.location.search);
     const matParam = searchParams.get('material');
     if (matParam && ['p', 'm', 'k', 'n', 's', 'h'].includes(matParam.toLowerCase())) {
       setSelectedMaterial(matParam.toUpperCase());
@@ -80,7 +79,7 @@ function InsertsContent() {
     if (catParam) {
       setSelectedCategory(catParam.toLowerCase());
     }
-  }, [searchParams]);
+  }, []);
 
   // Compute category counts for tab badges
   const categoryCounts = useMemo(() => {
@@ -1115,16 +1114,5 @@ function InsertsContent() {
 }
 
 export default function InsertsPage() {
-  return (
-    <Suspense fallback={
-      <div className="min-h-screen flex items-center justify-center bg-white font-sans">
-        <div className="text-center space-y-2">
-          <div className="w-8 h-8 border-4 border-[#007CC2] border-t-transparent rounded-full animate-spin mx-auto" />
-          <p className="text-xs font-bold text-slate-500 uppercase tracking-widest font-sans">Loading Inserts Table...</p>
-        </div>
-      </div>
-    }>
-      <InsertsContent />
-    </Suspense>
-  );
+  return <InsertsContent />;
 }

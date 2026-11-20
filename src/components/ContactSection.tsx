@@ -2,56 +2,26 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
-import { 
-  User, 
+import ContactForm from '@/components/ContactForm';
+import { SITE } from '@/lib/site';
+import {  
   Mail, 
-  Phone, 
-  Building2, 
-  Folder, 
-  MessageSquare, 
-  ArrowRight, 
-  CheckCircle2, 
+  Phone,    
+  ArrowRight,  
   Info, 
   Crosshair, 
   MapPin, 
   Clock, 
-  ChevronDown,
   ExternalLink,
   MessageCircle,
-  Zap,
-  ShieldCheck,
-  Truck,
   Copy,
   Check
 } from 'lucide-react';
 
-const QUICK_TOPICS = [
-  { id: 'quote', label: '🏷️ Price & Stock Quote', subject: 'Carbide Inserts & Tooling Quote' },
-  { id: 'breakdown', label: '⚡ Emergency Line-Stop Breakdown', subject: 'Emergency Spindle Breakdown Line-Stop' },
-  { id: 'collets', label: '🧰 CNC Collets & Holders', subject: 'CNC Collets & Toolholding Inquiry' },
-  { id: 'dealership', label: '📦 Wholesale / Dealership', subject: 'Dealership & Wholesale Sourcing' }
-];
-
 export default function ContactSection() {
   const [activeTab, setActiveTab] = useState<'details' | 'locate'>('details');
-  const [selectedTopic, setSelectedTopic] = useState<string>('quote');
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    phone: '',
-    company: '',
-    subject: 'Carbide Inserts & Tooling Quote',
-    message: ''
-  });
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSubmitted, setIsSubmitted] = useState(false);
   const [copiedPhone, setCopiedPhone] = useState(false);
   const [copiedEmail, setCopiedEmail] = useState(false);
-
-  const handleTopicSelect = (topic: typeof QUICK_TOPICS[0]) => {
-    setSelectedTopic(topic.id);
-    setFormData(prev => ({ ...prev, subject: topic.subject }));
-  };
 
   const handleCopy = (text: string, type: 'phone' | 'email') => {
     navigator.clipboard.writeText(text);
@@ -64,26 +34,6 @@ export default function ContactSection() {
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setIsSubmitted(true);
-      setTimeout(() => {
-        setIsSubmitted(false);
-        setFormData({
-          name: '',
-          email: '',
-          phone: '',
-          company: '',
-          subject: 'Carbide Inserts & Tooling Quote',
-          message: ''
-        });
-      }, 5000);
-    }, 900);
-  };
-
   return (
     <section className="w-full bg-slate-50/70 border-b border-slate-200 py-16 sm:py-24 relative overflow-hidden" id="contact">
       
@@ -93,8 +43,6 @@ export default function ContactSection() {
           src="/contact-illustration.jpg"
           alt="P.P.S Precision Cutting Tools & Industrial Infrastructure"
           fill
-          unoptimized
-          priority
           sizes="100vw"
           className="object-cover object-top sm:object-center select-none"
         />
@@ -146,232 +94,7 @@ export default function ContactSection() {
               </a>
             </div>
 
-            {/* Quick Topic Chips (Instant Focus Selector) */}
-            <div className="mb-5">
-              <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">
-                What do you need help with?
-              </label>
-              <div className="flex flex-wrap gap-2">
-                {QUICK_TOPICS.map((topic) => (
-                  <button
-                    key={topic.id}
-                    type="button"
-                    onClick={() => handleTopicSelect(topic)}
-                    className={`py-1.5 px-3 rounded-xl text-xs font-semibold transition-all cursor-pointer border ${
-                      selectedTopic === topic.id
-                        ? 'bg-[#f0f8fc] border-[#007CC2] text-[#007CC2] shadow-2xs font-bold'
-                        : 'bg-white border-slate-200 text-slate-600 hover:border-slate-300 hover:bg-slate-50'
-                    }`}
-                  >
-                    {topic.label}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            {isSubmitted ? (
-              <div className="py-14 flex flex-col items-center justify-center text-center">
-                <div className="w-16 h-16 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4 border border-emerald-200 shadow-sm animate-bounce">
-                  <CheckCircle2 size={32} />
-                </div>
-                <h3 className="text-xl font-black text-slate-900 mb-2">Inquiry Dispatched Successfully!</h3>
-                <p className="text-xs sm:text-sm text-slate-600 max-w-md leading-relaxed mb-4">
-                  Thank you, <strong>{formData.name || 'Valued Customer'}</strong>. Your tooling request has been assigned to our Gurugram technical desk. An engineer will follow up within <strong>30 minutes</strong>.
-                </p>
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-xs font-medium">
-                  <span>Reference ID: PPS-{(Math.random() * 900000 + 100000).toFixed(0)}</span>
-                </div>
-              </div>
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
-                
-                {/* Row 1: Name & Email */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {/* Name */}
-                  <div>
-                    <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">
-                      Name <span className="text-[#007CC2]">*</span>
-                    </label>
-                    <div className="relative flex items-center rounded-xl border border-slate-200 focus-within:border-[#007CC2] focus-within:ring-3 focus-within:ring-[#007CC2]/10 transition-all bg-white overflow-hidden shadow-2xs">
-                      <div className="pl-3.5 text-slate-400">
-                        <User size={16} />
-                      </div>
-                      <input
-                        type="text"
-                        required
-                        placeholder="John Doe"
-                        value={formData.name}
-                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full py-3 pl-2.5 pr-3 text-sm text-slate-800 placeholder-slate-400 bg-transparent outline-none font-medium"
-                      />
-                    </div>
-                  </div>
-
-                  {/* Email */}
-                  <div>
-                    <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">
-                      Email <span className="text-[#007CC2]">*</span>
-                    </label>
-                    <div className="relative flex items-center rounded-xl border border-slate-200 focus-within:border-[#007CC2] focus-within:ring-3 focus-within:ring-[#007CC2]/10 transition-all bg-white overflow-hidden shadow-2xs">
-                      <div className="pl-3.5 text-slate-400">
-                        <Mail size={16} />
-                      </div>
-                      <input
-                        type="email"
-                        required
-                        placeholder="john@example.com"
-                        value={formData.email}
-                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className="w-full py-3 pl-2.5 pr-3 text-sm text-slate-800 placeholder-slate-400 bg-transparent outline-none font-medium"
-                      />
-                    </div>
-                  </div>
-                </div>
-
-                {/* Row 2: Phone & Company */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {/* Phone */}
-                  <div>
-                    <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">
-                      Phone Number <span className="text-[#007CC2] font-semibold text-[10px]">(For urgent callback)</span>
-                    </label>
-                    <div className="relative flex items-center rounded-xl border border-slate-200 focus-within:border-[#007CC2] focus-within:ring-3 focus-within:ring-[#007CC2]/10 transition-all bg-white overflow-hidden shadow-2xs">
-                      <div className="pl-3.5 text-slate-400">
-                        <Phone size={16} />
-                      </div>
-                      <input
-                        type="tel"
-                        placeholder="+91 93505 09134"
-                        value={formData.phone}
-                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        className="w-full py-3 pl-2.5 pr-3 text-sm text-slate-800 placeholder-slate-400 bg-transparent outline-none font-medium"
-                      />
-                    </div>
-                  </div>
-
-                  {/* Company */}
-                  <div>
-                    <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">
-                      Company / Workshop Name
-                    </label>
-                    <div className="relative flex items-center rounded-xl border border-slate-200 focus-within:border-[#007CC2] focus-within:ring-3 focus-within:ring-[#007CC2]/10 transition-all bg-white overflow-hidden shadow-2xs">
-                      <div className="pl-3.5 text-slate-400">
-                        <Building2 size={16} />
-                      </div>
-                      <input
-                        type="text"
-                        placeholder="Your Company / Machine Shop"
-                        value={formData.company}
-                        onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                        className="w-full py-3 pl-2.5 pr-3 text-sm text-slate-800 placeholder-slate-400 bg-transparent outline-none font-medium"
-                      />
-                    </div>
-                  </div>
-                </div>
-
-                {/* Row 3: Subject */}
-                <div>
-                  <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">
-                    Inquiry Subject <span className="text-[#007CC2]">*</span>
-                  </label>
-                  <div className="relative flex items-center rounded-xl border border-slate-200 focus-within:border-[#007CC2] focus-within:ring-3 focus-within:ring-[#007CC2]/10 transition-all bg-white overflow-hidden shadow-2xs">
-                    <div className="pl-3.5 text-slate-400">
-                      <Folder size={16} />
-                    </div>
-                    <select
-                      required
-                      value={formData.subject}
-                      onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                      className="w-full py-3 pl-2.5 pr-9 text-sm text-slate-800 bg-transparent outline-none appearance-none font-medium cursor-pointer"
-                    >
-                      <option value="Carbide Inserts & Tooling Quote">Carbide Inserts &amp; Tooling Quote</option>
-                      <option value="CNC Collets & Toolholding Inquiry">CNC Collets &amp; Toolholding Inquiry</option>
-                      <option value="Emergency Spindle Breakdown Line-Stop">Emergency Spindle Breakdown Line-Stop</option>
-                      <option value="Technical Application & Tool Trial">Technical Application &amp; Tool Trial</option>
-                      <option value="Dealership & Wholesale Sourcing">Dealership &amp; Wholesale Sourcing</option>
-                      <option value="General Inquiry">General Inquiry</option>
-                    </select>
-                    <div className="absolute right-3.5 pointer-events-none text-slate-400">
-                      <ChevronDown size={16} />
-                    </div>
-                  </div>
-                </div>
-
-                {/* Row 4: Message */}
-                <div>
-                  <div className="flex items-center justify-between mb-1.5">
-                    <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-500">
-                      Requirement Details <span className="text-[#007CC2]">*</span>
-                    </label>
-                    <span className="text-[11px] font-medium text-slate-400">
-                      {formData.message.length}/2000
-                    </span>
-                  </div>
-                  <div className="relative rounded-xl border border-slate-200 focus-within:border-[#007CC2] focus-within:ring-3 focus-within:ring-[#007CC2]/10 transition-all bg-white overflow-hidden shadow-2xs">
-                    <textarea
-                      required
-                      rows={4}
-                      maxLength={2000}
-                      placeholder="Specify tool grades (e.g. TNMG 160408, ER32 collet, BT40 holder, diameter, material to cut, or quantity needed)..."
-                      value={formData.message}
-                      onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full p-3.5 text-sm text-slate-800 placeholder-slate-400 bg-transparent outline-none resize-none font-medium"
-                    />
-                  </div>
-                </div>
-
-                {/* Cloudflare Turnstile Verification Badge */}
-                <div className="pt-1 flex items-center justify-between">
-                  <div className="inline-flex items-center gap-3 px-3.5 py-2 rounded-xl bg-slate-50/90 border border-slate-200 shadow-2xs">
-                    <div className="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center">
-                      <CheckCircle2 size={13} className="stroke-[3]" />
-                    </div>
-                    <span className="text-xs font-bold text-slate-800">Verified Secure</span>
-                    <div className="h-4 w-px bg-slate-200 ml-0.5" />
-                    <div className="flex items-center gap-1.5 text-[10px] text-slate-500 font-semibold tracking-wider uppercase">
-                      <svg className="w-4 h-4 text-[#F38020]" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M18.8 10.3c-.3-2.6-2.5-4.6-5.2-4.6-2.3 0-4.3 1.5-5 3.6-.4-.1-.8-.2-1.3-.2-2.3 0-4.2 1.8-4.3 4.1C1.3 13.5 0 15 0 16.8 0 19.1 1.9 21 4.2 21h14.6c2.9 0 5.2-2.3 5.2-5.2 0-2.6-1.9-4.8-4.5-5.2-.2-.1-.5-.2-.7-.3z"/>
-                      </svg>
-                      <span>Cloudflare</span>
-                    </div>
-                    <span className="text-[9px] text-slate-400">Privacy • Terms</span>
-                  </div>
-
-                  <span className="text-[11px] text-slate-400 font-medium hidden sm:inline">
-                    🔒 SSL Encrypted • Zero Spam
-                  </span>
-                </div>
-
-                {/* High-Impact Submit Button */}
-                <div className="pt-2">
-                  <button
-                    type="submit"
-                    disabled={isSubmitting}
-                    className="w-full py-3.5 px-6 rounded-xl bg-[#007CC2] hover:bg-[#006aa6] text-white font-black text-sm shadow-md hover:shadow-lg transition-all duration-200 flex items-center justify-center gap-2 group cursor-pointer disabled:opacity-75"
-                  >
-                    <span>{isSubmitting ? 'Transmitting Request...' : 'Send Inquiry & Request Quote'}</span>
-                    <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
-                  </button>
-                </div>
-
-                {/* Trust Badges directly beneath CTA */}
-                <div className="pt-3 border-t border-slate-100 grid grid-cols-3 gap-2 text-center text-[10px] sm:text-[11px] text-slate-500 font-medium">
-                  <div className="flex items-center justify-center gap-1">
-                    <ShieldCheck size={13} className="text-[#007CC2]" />
-                    <span>100% Genuine</span>
-                  </div>
-                  <div className="flex items-center justify-center gap-1">
-                    <Zap size={13} className="text-[#007CC2]" />
-                    <span>&lt; 30 Min Response</span>
-                  </div>
-                  <div className="flex items-center justify-center gap-1">
-                    <Truck size={13} className="text-[#007CC2]" />
-                    <span>Same-Day NCR Buffer</span>
-                  </div>
-                </div>
-
-              </form>
-            )}
+            <ContactForm source="Homepage Contact Section" />
           </div>
 
           {/* Right Column: Direct Contact & Hours Card */}
@@ -485,7 +208,7 @@ export default function ContactSection() {
                           Headquarters &amp; Central Depot
                         </div>
                         <div className="text-xs font-bold text-slate-900 leading-snug">
-                          Shop-No. 4, Behind Petrol Pump, Sector 5, Gurugram-122001, Haryana
+                          {SITE.addressLines.join(' ')}
                         </div>
                       </div>
                     </div>
@@ -502,31 +225,18 @@ export default function ContactSection() {
                     <span className="text-[11px] text-slate-400 font-medium">Indian Standard Time (IST)</span>
                   </div>
 
-                  {/* Dark Night Schedule Box */}
+                  {/* Business hours */}
                   <div className="bg-[#0B1528] rounded-2xl p-5 border border-slate-800 text-white shadow-inner space-y-3">
-                    {/* Mon - Fri */}
-                    <div className="flex items-center justify-between text-xs">
-                      <span className="font-semibold text-slate-300">Mon - Fri</span>
-                      <span className="px-2.5 py-1 rounded-md bg-slate-800/90 text-slate-100 font-bold tracking-wide">
-                        9:00 AM - 6:00 PM
-                      </span>
-                    </div>
-
-                    {/* Saturday */}
-                    <div className="flex items-center justify-between text-xs">
-                      <span className="font-semibold text-slate-300">Saturday</span>
-                      <span className="px-2.5 py-1 rounded-md bg-slate-800/90 text-slate-100 font-bold tracking-wide">
-                        10:00 AM - 2:00 PM
-                      </span>
-                    </div>
-
-                    {/* Sunday */}
-                    <div className="flex items-center justify-between text-xs">
-                      <span className="font-semibold text-slate-300">Sunday</span>
-                      <span className="px-2.5 py-0.5 rounded-md bg-rose-500/20 text-rose-300 border border-rose-500/30 font-bold text-[11px]">
-                        Closed
-                      </span>
-                    </div>
+                    {SITE.hours.map((h) => (
+                      <div key={h.days} className="flex items-center justify-between text-xs">
+                        <span className="font-semibold text-slate-300">{h.days}</span>
+                        <span className={h.time === 'Closed'
+                          ? 'px-2.5 py-0.5 rounded-md bg-rose-500/20 text-rose-300 border border-rose-500/30 font-bold text-[11px]'
+                          : 'px-2.5 py-1 rounded-md bg-slate-800/90 text-slate-100 font-bold tracking-wide'}>
+                          {h.time}
+                        </span>
+                      </div>
+                    ))}
                   </div>
                 </div>
 
@@ -537,7 +247,7 @@ export default function ContactSection() {
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 h-[270px] bg-slate-100 shadow-inner">
                   <iframe
                     title="P.P.S Industrial Products Location"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3508.384639912759!2d77.02441117549377!3d28.459500075759735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19d5828859bf%3A0xc39f82d2b512c1e7!2sSheetla%20Mata%20Rd%2C%20Sector%205%2C%20Gurugram%2C%20Haryana%20122001!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                    src={SITE.mapsEmbed}
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}

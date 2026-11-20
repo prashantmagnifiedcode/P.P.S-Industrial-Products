@@ -5,7 +5,8 @@ import path from 'path';
 export async function POST(request: Request) {
   try {
     const body = await request.json();
-    const { phone, requirement } = body;
+    const { phone, requirement, name, email, company, subject, source } = body;
+    const clean = (v: unknown, max = 200) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
     // Validate phone number (minimum 8 digits after stripping non-numeric chars)
     const numericPhone = (phone || '').replace(/\D/g, '');
@@ -21,10 +22,14 @@ export async function POST(request: Request) {
     const leadRecord = {
       refId,
       phone: phone.trim(),
-      requirement: (requirement || '').trim(),
+      name: clean(name),
+      email: clean(email),
+      company: clean(company),
+      subject: clean(subject),
+      requirement: clean(requirement, 2000),
       targetRecipient: '+919350509134',
       createdAt: timestamp,
-      source: 'Quick Inquiry Popup Modal',
+      source: clean(source) || 'Quick Inquiry Popup Modal',
     };
 
     // Safely store lead in local data store so inquiries are recorded on server
@@ -53,7 +58,8 @@ export async function POST(request: Request) {
     // Direct logging to console for instant developer/admin visibility
     console.log('========================================================');
     console.log(`[PPS LEAD DISPATCH] New Inquiry Received: Ref ${refId}`);
-    console.log(`Client Contact No: ${leadRecord.phone}`);
+    console.log(`Client: ${leadRecord.name || '-'} (${leadRecord.company || '-'}) ${leadRecord.phone} ${leadRecord.email}`);
+    console.log(`Subject: ${leadRecord.subject || '-'} | Source: ${leadRecord.source}`);
     console.log(`Requirement: ${leadRecord.requirement || 'Not specified (Requested direct callback)'}`);
     console.log(`Destination: ${leadRecord.targetRecipient} (P.P.S Industrial Sales Desk)`);
     console.log(`Time: ${leadRecord.createdAt}`);

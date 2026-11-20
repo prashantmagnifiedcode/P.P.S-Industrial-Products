@@ -430,9 +430,9 @@ export default function DealershipPage() {
                     <Briefcase size={14} className="text-[#007CC2]" />
                     <span>Official Partner Registration</span>
                   </div>
-                  <h3 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                    Apply for Dealership &amp; Wholesale Account
-                  </h3>
+                  <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+                    Apply for Cutting Tools Dealership &amp; Wholesale Account
+                  </h1>
                   <p className="text-xs sm:text-sm text-slate-600 font-normal">
                     Complete this quick application to access our Tier-1 wholesale catalog, OEM certificate archives, and regional stockist benefits.
                   </p>

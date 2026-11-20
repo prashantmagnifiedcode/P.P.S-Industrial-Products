@@ -1,5 +1,3 @@
-'use client';
-
 import React from 'react';
 import Image from 'next/image';
 import { ExternalLink, MessageCircle } from 'lucide-react';
@@ -59,7 +57,6 @@ export default function HittcoSection() {
             fill
             sizes="100vw"
             className="object-cover object-center opacity-25 mix-blend-overlay"
-            priority
           />
           {/* Deep Primary Blue Gradient Overlay */}
           <div className="absolute inset-0 bg-gradient-to-r from-[#005e94] via-[#007CC2] to-[#005282] opacity-90" />
@@ -84,7 +81,6 @@ export default function HittcoSection() {
                 alt="Hittco Tools Ltd Official Logo"
                 width={300}
                 height={109}
-                priority
                 className="h-12 sm:h-16 md:h-20 w-auto object-contain drop-shadow-[0_6px_28px_rgba(0,0,0,0.4)]"
               />
             </a>

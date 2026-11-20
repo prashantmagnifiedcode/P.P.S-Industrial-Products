@@ -842,24 +842,36 @@ export default function Header({ isScrolled: propIsScrolled }: HeaderProps = {})
                 </li>
                 <li className="hidden lg:block">
                   <Link
-                    href="/#about"
-                    className="relative h-11 px-2.5 lg:px-3 text-xs font-bold transition-all flex items-center whitespace-nowrap text-white/95 hover:text-white border-b-[3px] border-transparent hover:border-amber-400 bg-transparent"
+                    href="/about"
+                    className={`relative h-11 px-2.5 lg:px-3 text-xs font-bold transition-all flex items-center whitespace-nowrap bg-transparent border-b-[3px] ${
+                      pathname === '/about'
+                        ? 'border-amber-400 text-white'
+                        : 'border-transparent text-white/95 hover:text-white hover:border-amber-400'
+                    }`}
                   >
                     About PPS
                   </Link>
                 </li>
                 <li className="hidden xl:block">
                   <Link
-                    href="/#team"
-                    className="relative h-11 px-2.5 lg:px-3 text-xs font-bold transition-all flex items-center whitespace-nowrap text-white/95 hover:text-white border-b-[3px] border-transparent hover:border-amber-400 bg-transparent"
+                    href="/team"
+                    className={`relative h-11 px-2.5 lg:px-3 text-xs font-bold transition-all flex items-center whitespace-nowrap bg-transparent border-b-[3px] ${
+                      pathname === '/team'
+                        ? 'border-amber-400 text-white'
+                        : 'border-transparent text-white/95 hover:text-white hover:border-amber-400'
+                    }`}
                   >
                     Our Team
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="/#contact"
-                    className="relative h-11 px-2.5 lg:px-3 text-xs font-bold transition-all flex items-center whitespace-nowrap text-white/95 hover:text-white border-b-[3px] border-transparent hover:border-amber-400 bg-transparent"
+                    href="/contact"
+                    className={`relative h-11 px-2.5 lg:px-3 text-xs font-bold transition-all flex items-center whitespace-nowrap bg-transparent border-b-[3px] ${
+                      pathname === '/contact'
+                        ? 'border-amber-400 text-white'
+                        : 'border-transparent text-white/95 hover:text-white hover:border-amber-400'
+                    }`}
                   >
                     Depot &amp; Contact
                   </Link>
@@ -1139,21 +1151,21 @@ export default function Header({ isScrolled: propIsScrolled }: HeaderProps = {})
                       <Flame size={12} className="text-[#007CC2]" />
                     </Link>
                     <Link
-                      href="/#about"
+                      href="/about"
                       onClick={() => setIsMobileMenuOpen(false)}
                       className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800 hover:text-[#007CC2] hover:bg-[#f0f8fc]"
                     >
                       About PPS
                     </Link>
                     <Link
-                      href="/#team"
+                      href="/team"
                       onClick={() => setIsMobileMenuOpen(false)}
                       className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800 hover:text-[#007CC2] hover:bg-[#f0f8fc]"
                     >
                       Our Team
                     </Link>
                     <Link
-                      href="/#contact"
+                      href="/contact"
                       onClick={() => setIsMobileMenuOpen(false)}
                       className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800 hover:text-[#007CC2] hover:bg-[#f0f8fc]"
                     >

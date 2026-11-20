@@ -152,12 +152,12 @@ export default function HeroSection() {
         <div className="max-w-md backdrop-blur-md bg-slate-900/90 sm:bg-slate-950/50 p-3.5 sm:p-5 rounded-2xl border border-white/10 sm:border-white/15 shadow-2xl space-y-2 text-left">
 
           {/* Compact Punchy Headline */}
-          <h1 className="text-base sm:text-2xl font-black text-white tracking-tight leading-snug">
+          <h2 className="text-base sm:text-2xl font-black text-white tracking-tight leading-snug">
             {SLIDES[currentSlide].title}{' '}
             <span className="bg-gradient-to-r from-[#007CC2] via-[#38bdf8] to-sky-200 bg-clip-text text-transparent">
               {SLIDES[currentSlide].titleHighlight}
             </span>
-          </h1>
+          </h2>
 
           {/* Description */}
           <p className="text-slate-300 text-[11px] sm:text-xs leading-relaxed font-medium line-clamp-2 sm:line-clamp-1">

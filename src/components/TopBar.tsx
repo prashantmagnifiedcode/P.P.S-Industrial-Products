@@ -1,5 +1,3 @@
-'use client';
-
 import { Phone, Mail, Clock, ShieldCheck, MapPin } from 'lucide-react';
 
 export default function TopBar() {

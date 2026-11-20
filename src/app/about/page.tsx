@@ -47,6 +47,14 @@ export default function AboutPage() {
         </div>
 
         <main className="flex-1 flex flex-col">
+          <div className="bg-white">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10 text-center">
+              <h1 className="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">
+                About P.P.S Industrial Products – <span className="text-[#007CC2]">Cutting Tools Supplier in Gurugram</span>
+              </h1>
+            </div>
+          </div>
+
           {/* Main About Section with Expo Awards & IndiaMART Credential Cards */}
           <AboutSection />
 

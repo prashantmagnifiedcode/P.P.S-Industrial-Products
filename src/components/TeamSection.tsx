@@ -1,5 +1,3 @@
-'use client';
-
 import React from 'react';
 import Image from 'next/image';
 import { 
@@ -91,7 +89,6 @@ export default function TeamSection() {
             fill
             sizes="100vw"
             className="object-contain object-center scale-100 sm:scale-105"
-            priority
           />
         </div>
 

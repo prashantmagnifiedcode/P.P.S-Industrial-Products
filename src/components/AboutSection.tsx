@@ -1,5 +1,3 @@
-'use client';
-
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -57,8 +55,6 @@ export default function AboutSection() {
               alt="About P.P.S Industrial Products - Precision in Every Cut"
               width={960}
               height={360}
-              unoptimized
-              priority
               className="w-full h-auto object-contain drop-shadow-sm select-none relative z-10"
             />
           </div>

@@ -1,8 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-
+  poweredByHeader: false,
+  compress: true,
+  experimental: {
+    // Tree-shake icon imports so only the icons actually used are bundled.
+    optimizePackageImports: ['lucide-react'],
+  },
   images: {
+    formats: ['image/avif', 'image/webp'],
+    minimumCacheTTL: 60 * 60 * 24 * 30,
     remotePatterns: [
       {
         protocol: 'https',
@@ -33,6 +40,15 @@ const nextConfig: NextConfig = {
         hostname: 'companieslogo.com',
       },
     ],
+  },
+  async headers() {
+    return [
+      {
+        // Long-lived browser caching for static images / logos in /public
+        source: '/:all*(jpg|jpeg|png|webp|avif|svg|ico)',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' }],
+      },
+    ];
   },
 };
 
