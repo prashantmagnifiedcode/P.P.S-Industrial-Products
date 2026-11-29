@@ -229,7 +229,7 @@ export default function ToolingDetailPage() {
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
               <span className="font-semibold text-slate-900">
-                P.P.S Central Hub (Sector 5 Gurugram):
+                P.P.S Industrial Products:
               </span>
               <span className="text-slate-600">
                 Express dispatch Pan India &amp; Delhi-NCR.
@@ -262,7 +262,7 @@ export default function ToolingDetailPage() {
               </div>
               <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
                 <ShieldCheck size={14} className="text-[#007CC2]" />
-                <span>Sector 5 Gurugram Verified Tooling</span>
+                <span>OEM Verified Tooling Specifications</span>
               </div>
             </div>
 

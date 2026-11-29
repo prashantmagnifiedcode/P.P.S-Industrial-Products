@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 
 const DEFAULT_TITLE = 'Cutting Tools Supplier in Gurugram | Carbide Inserts, End Mills & CNC Tooling';
 const DEFAULT_DESCRIPTION =
-  'P.P.S Industrial Products, Gurugram – authorized dealer of cutting tools: carbide turning inserts (TNMG, CNMG, WNMG, DNMG, VNMG), APMT milling, threading & grooving inserts, solid carbide end mills, drills, BT40/BT50 holders, ER collets, PFERD & Lexustec. Genuine stock, same-day dispatch across India. Call +91 93505 09134.';
+  'P.P.S Industrial Products, Gurugram – authorized dealer of cutting tools: carbide turning inserts (TNMG, CNMG, WNMG, DNMG, VNMG), APMT milling, threading & grooving inserts, solid carbide end mills, drills, BT40/BT50 holders, ER collets, PFERD & Lexustec. Genuine OEM tooling, pan-India dispatch. Call +91 93505 09134.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

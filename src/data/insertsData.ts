@@ -138,7 +138,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT001 (08IR A60 ISO LT2527) - List Price: ₹1075.00/pc.",
@@ -177,7 +177,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT002 (11IR A60 ISO LT2527) - List Price: ₹675.00/pc.",
@@ -216,7 +216,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT003 (11IR A55 ISO LT2527) - List Price: ₹675.00/pc.",
@@ -255,7 +255,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT004 (11IR 1.00 ISO LT2527) - List Price: ₹675.00/pc.",
@@ -294,7 +294,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT005 (11IR 1.50 ISO LT2527) - List Price: ₹675.00/pc.",
@@ -333,7 +333,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT006 (16ER 0.75 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -372,7 +372,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT007 (16ER 1.00 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -411,7 +411,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT008 (16ER 1.25 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -450,7 +450,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT009 (16ER 1.50 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -489,7 +489,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT010 (16ER 1.75 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -528,7 +528,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT011 (16ER 2.00 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -567,7 +567,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT012 (16ER 2.50 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -606,7 +606,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT013 (16ER 3.00 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -645,7 +645,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT014 (16IR 1.00 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -684,7 +684,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT015 (16IR 1.25 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -723,7 +723,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT016 (16IR 1.50 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -762,7 +762,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT017 (16IR 1.75 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -801,7 +801,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT018 (16IR 2.00 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -840,7 +840,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT019 (16IR 2.50 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -879,7 +879,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT020 (16IR 3.00 ISO LT2527) - List Price: ₹745.00/pc.",
@@ -918,7 +918,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT021 (22ER 3.50 ISO LT2527) - List Price: ₹1225.00/pc.",
@@ -957,7 +957,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT022 (22ER 4.00 ISO LT2527) - List Price: ₹1225.00/pc.",
@@ -996,7 +996,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT023 (22ER 4.50 ISO LT2527) - List Price: ₹1225.00/pc.",
@@ -1035,7 +1035,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT024 (22ER 5.00 ISO LT2527) - List Price: ₹1225.00/pc.",
@@ -1074,7 +1074,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT025 (22IR 3.50 ISO LT2527) - List Price: ₹1225.00/pc.",
@@ -1113,7 +1113,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT026 (22IR 4.00 ISO LT2527) - List Price: ₹1225.00/pc.",
@@ -1152,7 +1152,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT027 (22IR 4.50 ISO LT2527) - List Price: ₹1225.00/pc.",
@@ -1191,7 +1191,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT028 (22IR 5.00 ISO LT2527) - List Price: ₹1225.00/pc.",
@@ -1230,7 +1230,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT029 (LDC 2.00 -0.20 LT2527) - List Price: ₹395.00/pc.",
@@ -1269,7 +1269,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT030 (LDC 3.00 -0.20 LT2527) - List Price: ₹425.00/pc.",
@@ -1308,7 +1308,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT031 (LDC 4.00 -0.20 LT2527) - List Price: ₹495.00/pc.",
@@ -1347,7 +1347,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT032 (LDC 5.00 -0.20 LT2527) - List Price: ₹635.00/pc.",
@@ -1386,7 +1386,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT033 (LDC 6.00 -0.20 LT2527) - List Price: ₹725.00/pc.",
@@ -1425,7 +1425,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT034 (LDT 2.00-1.00 RU LT2527) - List Price: ₹485.00/pc.",
@@ -1464,7 +1464,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT035 (LDT 3.00-1.50 RU LT2527) - List Price: ₹415.00/pc.",
@@ -1503,7 +1503,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT036 (LDT 4.00-2.00 RU LT2527) - List Price: ₹610.00/pc.",
@@ -1542,7 +1542,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT037 (LDT 5.00-2.50 RU LT2527) - List Price: ₹750.00/pc.",
@@ -1581,7 +1581,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT038 (LDT 6.00-3.00RU LT2527) - List Price: ₹875.00/pc.",
@@ -1620,7 +1620,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT039 (MGMN150 LT2527) - List Price: ₹385.00/pc.",
@@ -1659,7 +1659,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT040 (MGMN200 LT2527) - List Price: ₹385.00/pc.",
@@ -1698,7 +1698,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT041 (MGMN300 LT2527) - List Price: ₹425.00/pc.",
@@ -1737,7 +1737,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT042 (MGMN400 LT2527) - List Price: ₹495.00/pc.",
@@ -1776,7 +1776,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT043 (MGMN500 LT2527) - List Price: ₹635.00/pc.",
@@ -1815,7 +1815,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT044 (MGMN600 LT2527) - List Price: ₹725.00/pc.",
@@ -1854,7 +1854,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT045 (MRMN200 LT2527) - List Price: ₹485.00/pc.",
@@ -1893,7 +1893,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT046 (MRMN300 LT2527) - List Price: ₹415.00/pc.",
@@ -1932,7 +1932,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT047 (MRMN400 LT2527) - List Price: ₹610.00/pc.",
@@ -1971,7 +1971,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT048 (MRMN500 LT2527) - List Price: ₹750.00/pc.",
@@ -2010,7 +2010,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT049 (MRMN600 LT2527) - List Price: ₹875.00/pc.",
@@ -2049,7 +2049,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT050 (GRIP5008YKT) - List Price: ₹1480.00/pc.",
@@ -2088,7 +2088,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT051 (GDM5020N-080 GMKT) - List Price: ₹1050.00/pc.",
@@ -2127,7 +2127,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT052 (SPGT 040204 DG LT2527) - List Price: ₹375.00/pc.",
@@ -2166,7 +2166,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT053 (SPGT 050204 DG LT2527) - List Price: ₹325.00/pc.",
@@ -2205,7 +2205,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT054 (SPGT 060204 DG LT2527) - List Price: ₹325.00/pc.",
@@ -2244,7 +2244,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT055 (SPGT 07T308 DG LT2527) - List Price: ₹375.00/pc.",
@@ -2283,7 +2283,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT056 (SPGT 090408 DG LT2527) - List Price: ₹485.00/pc.",
@@ -2322,7 +2322,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT057 (SPGT 110408 DG LT2527) - List Price: ₹670.00/pc.",
@@ -2361,7 +2361,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT058 (SPGT 140512 DG LT2527) - List Price: ₹780.00/pc.",
@@ -2400,7 +2400,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT059 (SPMG 040204 DG LT2527) - List Price: ₹375.00/pc.",
@@ -2439,7 +2439,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT060 (SPMG 050204 DG LT2527) - List Price: ₹325.00/pc.",
@@ -2478,7 +2478,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT061 (SPMG 060204 DG LT2527) - List Price: ₹325.00/pc.",
@@ -2517,7 +2517,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT062 (SPMG 07T308 DG LT2527) - List Price: ₹375.00/pc.",
@@ -2556,7 +2556,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT063 (SPMG 090408 DG LT2527) - List Price: ₹485.00/pc.",
@@ -2595,7 +2595,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT064 (SPMG 110408 DG LT2527) - List Price: ₹670.00/pc.",
@@ -2634,7 +2634,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT065 (SPMG 140512 DG LT2527) - List Price: ₹780.00/pc.",
@@ -2673,7 +2673,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT066 (APMT 1135PDER  LT5080) - List Price: ₹310.00/pc.",
@@ -2712,7 +2712,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT067 (APMT 1135PDER  LT2527) - List Price: ₹335.00/pc.",
@@ -2749,7 +2749,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT068 (APGT 1135 PER AL LT10) - List Price: ₹310.00/pc.",
@@ -2788,7 +2788,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT069 (APMT 1604PDER  LT5080) - List Price: ₹328.00/pc.",
@@ -2827,7 +2827,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT070 (APMT 1604PDER  LT2527) - List Price: ₹328.00/pc.",
@@ -2866,7 +2866,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT071 (APMT 160420PDER LT5080) - List Price: ₹428.00/pc.",
@@ -2903,7 +2903,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT072 (APGT 1604 PER AL LT10) - List Price: ₹328.00/pc.",
@@ -2942,7 +2942,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT073 (BNM-120KT LT5080) - List Price: ₹2150.00/pc.",
@@ -2981,7 +2981,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT074 (BNM-160KT LT5080) - List Price: ₹2350.00/pc.",
@@ -3020,7 +3020,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT075 (BNM-200KT LT5080) - List Price: ₹2850.00/pc.",
@@ -3059,7 +3059,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT076 (BNM-250KT LT5080) - List Price: ₹3290.00/pc.",
@@ -3098,7 +3098,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT077 (HNMX 090608) - List Price: ₹950.00/pc.",
@@ -3137,7 +3137,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT078 (LNMU 0303 ZER LT8070) - List Price: ₹310.00/pc.",
@@ -3176,7 +3176,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT079 (LNMU 0303 ZER LT5080) - List Price: ₹310.00/pc.",
@@ -3215,7 +3215,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT080 (LNGU 15T608SRGEKT) - List Price: ₹944.00/pc.",
@@ -3254,7 +3254,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT081 (MPHW060308ZELK) - List Price: ₹625.00/pc.",
@@ -3293,7 +3293,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT082 (NNMU200608ZEN MK) - List Price: ₹1249.00/pc.",
@@ -3332,7 +3332,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT083 (NNMU200708ZEN MK) - List Price: ₹1375.00/pc.",
@@ -3371,7 +3371,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT084 (ODMT040408EN41K) - List Price: ₹584.00/pc.",
@@ -3410,7 +3410,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT085 (ONMU 060408 GM) - List Price: ₹722.00/pc.",
@@ -3449,7 +3449,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT086 (PNMU 0905XNER-GM) - List Price: ₹680.00/pc.",
@@ -3488,7 +3488,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT087 (RCMT 0803MOT LT5080) - List Price: ₹390.00/pc.",
@@ -3527,7 +3527,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT088 (RPMT 10T3 MOT LT5080) - List Price: ₹310.00/pc.",
@@ -3566,7 +3566,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT089 (RPMT 10T3 MOT LT2527) - List Price: ₹335.00/pc.",
@@ -3605,7 +3605,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT090 (RDMW 1204 MOT BM LT5080) - List Price: ₹300.00/pc.",
@@ -3644,7 +3644,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT091 (RDMW 1204 MOT BM LT2527) - List Price: ₹345.00/pc.",
@@ -3683,7 +3683,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT092 (RPMT 1204 MOT LT5080) - List Price: ₹300.00/pc.",
@@ -3722,7 +3722,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT093 (RPMT 1204 MOT LT2527) - List Price: ₹345.00/pc.",
@@ -3761,7 +3761,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT094 (RDMT 1604MOT LT5080) - List Price: ₹580.00/pc.",
@@ -3800,7 +3800,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT095 (RDMT 1604MOT LT5080) - List Price: ₹620.00/pc.",
@@ -3839,7 +3839,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT096 (RCMT 2006MOT LT5080) - List Price: ₹1050.00/pc.",
@@ -3878,7 +3878,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT097 (RCMT 2006MOT LT2527) - List Price: ₹1150.00/pc.",
@@ -3917,7 +3917,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT098 (SDMT 120512 LT5080) - List Price: ₹460.00/pc.",
@@ -3956,7 +3956,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT099 (SDMT 120512 LT2527) - List Price: ₹460.00/pc.",
@@ -3995,7 +3995,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT100 (SNMX 1206 ANN LT2527) - List Price: ₹720.00/pc.",
@@ -4034,7 +4034,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT101 (SNMU 120608HNEN) - List Price: ₹720.00/pc.",
@@ -4073,7 +4073,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT102 (SNMU 130708ZNER) - List Price: ₹875.00/pc.",
@@ -4112,7 +4112,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT103 (TPKN2204 PDER LT2527) - List Price: ₹355.00/pc.",
@@ -4151,7 +4151,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT104 (WNMG 04030E GM LT5080) - List Price: ₹465.00/pc.",
@@ -4190,7 +4190,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT105 (WNMU 080608 GM LT5080) - List Price: ₹520.00/pc.",
@@ -4229,7 +4229,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT106 (CCMT060202 PC LT8070) - List Price: ₹225.00/pc.",
@@ -4268,7 +4268,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT107 (CCMT 060204 PC LT8070) - List Price: ₹225.00/pc.",
@@ -4307,7 +4307,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT108 (CCMT 060208 PC LT8070) - List Price: ₹225.00/pc.",
@@ -4345,7 +4345,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT109 (CCMT060202 PC LT 3200) - List Price: ₹225.00/pc.",
@@ -4383,7 +4383,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT110 (CCMT 060204 PC LT3200) - List Price: ₹225.00/pc.",
@@ -4421,7 +4421,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT111 (CCMT 060208 PC LT3200) - List Price: ₹225.00/pc.",
@@ -4460,7 +4460,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT112 (CCMT 060202 LG LT2000) - List Price: ₹245.00/pc.",
@@ -4499,7 +4499,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT113 (CCMT 060204 LG LT2000) - List Price: ₹245.00/pc.",
@@ -4538,7 +4538,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT114 (CCMT 060208 LG LT2000) - List Price: ₹245.00/pc.",
@@ -4577,7 +4577,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT115 (CCMT 060202LG LV2020) - List Price: ₹275.00/pc.",
@@ -4616,7 +4616,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT116 (CCMT 060204LG LV2020) - List Price: ₹275.00/pc.",
@@ -4655,7 +4655,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT117 (CCMT 060208LG LV2020) - List Price: ₹275.00/pc.",
@@ -4693,7 +4693,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT118 (CCMT 09T302 PC LT3200) - List Price: ₹295.00/pc.",
@@ -4731,7 +4731,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT119 (CCMT 09T304 PC LT3200) - List Price: ₹295.00/pc.",
@@ -4769,7 +4769,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT120 (CCMT 09T308 PC LT3200) - List Price: ₹295.00/pc.",
@@ -4808,7 +4808,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT121 (CCMT 09T302 PC LT8070) - List Price: ₹295.00/pc.",
@@ -4847,7 +4847,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT122 (CCMT 09T304 PC LT8070) - List Price: ₹295.00/pc.",
@@ -4886,7 +4886,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT123 (CCMT 09T308 PC LT8070) - List Price: ₹295.00/pc.",
@@ -4925,7 +4925,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT124 (CCMT 09T302 LG LT2000) - List Price: ₹375.00/pc.",
@@ -4964,7 +4964,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT125 (CCMT 09T304 LG LT2000) - List Price: ₹375.00/pc.",
@@ -5003,7 +5003,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT126 (CCMT 09T308 LG LT2000) - List Price: ₹375.00/pc.",
@@ -5042,7 +5042,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT127 (CCMT 09T302 LG LV2020) - List Price: ₹405.00/pc.",
@@ -5081,7 +5081,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT128 (CCMT 09T304 LG LV2020) - List Price: ₹405.00/pc.",
@@ -5120,7 +5120,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT129 (CCMT 09T308 LG LV2020) - List Price: ₹405.00/pc.",
@@ -5158,7 +5158,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT130 (CNMG 120404 LM LT2800) - List Price: ₹415.00/pc.",
@@ -5196,7 +5196,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT131 (CNMG 120408 LM LT2800) - List Price: ₹415.00/pc.",
@@ -5234,7 +5234,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT132 (CNMG 120412 LM LT2800) - List Price: ₹415.00/pc.",
@@ -5272,7 +5272,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT133 (CNMG 120404 PM LT2800) - List Price: ₹415.00/pc.",
@@ -5310,7 +5310,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT134 (CNMG 120408 PM LT2800) - List Price: ₹415.00/pc.",
@@ -5348,7 +5348,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT135 (CNMG 120412 PM LT2800) - List Price: ₹415.00/pc.",
@@ -5386,7 +5386,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT136 (CNMG 120404 LQ LT3200) - List Price: ₹415.00/pc.",
@@ -5424,7 +5424,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT137 (CNMG 120408 LQ LT3200) - List Price: ₹415.00/pc.",
@@ -5462,7 +5462,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT138 (CNMG 120412 LQ LT3200) - List Price: ₹415.00/pc.",
@@ -5501,7 +5501,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT139 (CNMG 120404 LA LT2527) - List Price: ₹435.00/pc.",
@@ -5540,7 +5540,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT140 (CNMG 120408 LA LT2527) - List Price: ₹435.00/pc.",
@@ -5579,7 +5579,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT141 (CNMG 120412 LA LT2527) - List Price: ₹435.00/pc.",
@@ -5617,7 +5617,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT142 (CNMG 160608 LM LT2800) - List Price: ₹750.00/pc.",
@@ -5655,7 +5655,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT143 (CNMG 160612 LM LT2800) - List Price: ₹750.00/pc.",
@@ -5693,7 +5693,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT144 (CNMG 190608 LM LT2800) - List Price: ₹975.00/pc.",
@@ -5731,7 +5731,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT145 (CNMG 190612 LM LT2800) - List Price: ₹975.00/pc.",
@@ -5769,7 +5769,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT146 (CNMG 190616 LM LT2800) - List Price: ₹975.00/pc.",
@@ -5808,7 +5808,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT147 (DCMT 070202 LQ LT2000) - List Price: ₹315.00/pc.",
@@ -5847,7 +5847,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT148 (DCMT 070204 LQ LT2000) - List Price: ₹315.00/pc.",
@@ -5886,7 +5886,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT149 (DCMT 070208 LQ LT2000) - List Price: ₹315.00/pc.",
@@ -5925,7 +5925,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT150 (DCMT 11T302 LGLT2000) - List Price: ₹335.00/pc.",
@@ -5964,7 +5964,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT151 (DCMT 11T304 LG LT2000) - List Price: ₹335.00/pc.",
@@ -6003,7 +6003,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT152 (DCMT 11T308 LG LT2000) - List Price: ₹335.00/pc.",
@@ -6042,7 +6042,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT153 (DCMT 11T302 LG LV2010) - List Price: ₹435.00/pc.",
@@ -6081,7 +6081,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT154 (DCMT 11T304 LG LV2010) - List Price: ₹435.00/pc.",
@@ -6120,7 +6120,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT155 (DCMT 11T308 LG LV2010) - List Price: ₹435.00/pc.",
@@ -6159,7 +6159,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT156 (DCMT 11T302 LG LV2020) - List Price: ₹435.00/pc.",
@@ -6198,7 +6198,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT157 (DCMT 11T304 LG LV2020) - List Price: ₹435.00/pc.",
@@ -6237,7 +6237,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT158 (DCMT 11T308 LG LV2020) - List Price: ₹435.00/pc.",
@@ -6276,7 +6276,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT159 (DCMT 11T302 LG LT8070) - List Price: ₹325.00/pc.",
@@ -6315,7 +6315,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT160 (DCMT 11T304 LG LT8070) - List Price: ₹325.00/pc.",
@@ -6354,7 +6354,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT161 (DCMT 11T308 LG LT8070) - List Price: ₹325.00/pc.",
@@ -6393,7 +6393,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT162 (DCMT 11T302 LG LV2310) - List Price: ₹435.00/pc.",
@@ -6432,7 +6432,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT163 (DCMT 11T304 LG LV2310) - List Price: ₹435.00/pc.",
@@ -6471,7 +6471,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT164 (DCMT 11T308 LG LV2310) - List Price: ₹435.00/pc.",
@@ -6509,7 +6509,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT165 (DNMG 110404 TM LT2800) - List Price: ₹395.00/pc.",
@@ -6547,7 +6547,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT166 (DNMG 110408 TM LT2800) - List Price: ₹395.00/pc.",
@@ -6585,7 +6585,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT167 (DNMG 110412 TM LT2800) - List Price: ₹395.00/pc.",
@@ -6623,7 +6623,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT168 (DNMG 150404 LM LT2800) - List Price: ₹495.00/pc.",
@@ -6661,7 +6661,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT169 (DNMG 150408 LM LT2800) - List Price: ₹495.00/pc.",
@@ -6699,7 +6699,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT170 (DNMG 150412 LM LT2800) - List Price: ₹495.00/pc.",
@@ -6737,7 +6737,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT171 (DNMG 150604 LM LT2800) - List Price: ₹515.00/pc.",
@@ -6775,7 +6775,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT172 (DNMG 150608 LM LT2800) - List Price: ₹515.00/pc.",
@@ -6813,7 +6813,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT173 (DNMG 150612 LM LT2800) - List Price: ₹515.00/pc.",
@@ -6851,7 +6851,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT174 (DNMG 150604 PM LT3200) - List Price: ₹515.00/pc.",
@@ -6889,7 +6889,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT175 (DNMG 150608 PM LT3200) - List Price: ₹515.00/pc.",
@@ -6927,7 +6927,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT176 (DNMG 150612 PM LT3200) - List Price: ₹515.00/pc.",
@@ -6966,7 +6966,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT177 (DNMG 150604 LA LT2527) - List Price: ₹625.00/pc.",
@@ -7005,7 +7005,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT178 (DNMG 150608 LA LT2527) - List Price: ₹625.00/pc.",
@@ -7044,7 +7044,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT179 (DNMG 150612 LA LT2527) - List Price: ₹625.00/pc.",
@@ -7082,7 +7082,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT180 (SNMG 120404 LM LT2800) - List Price: ₹625.00/pc.",
@@ -7120,7 +7120,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT181 (SNMG 120408 LM LT2800) - List Price: ₹625.00/pc.",
@@ -7158,7 +7158,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT182 (SNMG 120412 LM LT2800) - List Price: ₹625.00/pc.",
@@ -7197,7 +7197,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT183 (TBGH 060102R/L S LT2000) - List Price: ₹410.00/pc.",
@@ -7236,7 +7236,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT184 (TBGH 060104R/L S LT2000) - List Price: ₹410.00/pc.",
@@ -7275,7 +7275,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT185 (TPGH 080204R/L S LT2000) - List Price: ₹410.00/pc.",
@@ -7314,7 +7314,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT186 (TPGH 080208R/L S LT2000) - List Price: ₹410.00/pc.",
@@ -7353,7 +7353,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT187 (TPGH 090202R/L-S LT2000) - List Price: ₹375.00/pc.",
@@ -7392,7 +7392,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT188 (TPGH 090204R/L-S LT2000) - List Price: ₹375.00/pc.",
@@ -7431,7 +7431,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT189 (TPGH 110302R/L-S LT2000) - List Price: ₹435.00/pc.",
@@ -7470,7 +7470,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT190 (TPGH 110304R/L-S LT2000) - List Price: ₹435.00/pc.",
@@ -7509,7 +7509,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT191 (TPGH 110308R/L-S LT2000) - List Price: ₹435.00/pc.",
@@ -7548,7 +7548,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT192 (TBGT 060102R/L -S LV2020) - List Price: ₹510.00/pc.",
@@ -7587,7 +7587,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT193 (TBGT 060104R/L -S LV2020) - List Price: ₹510.00/pc.",
@@ -7626,7 +7626,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT194 (TPGT080202R/L -S LV2020) - List Price: ₹510.00/pc.",
@@ -7665,7 +7665,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT195 (TPGT080204R/L -S LV2020) - List Price: ₹510.00/pc.",
@@ -7704,7 +7704,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT196 (TPGT 090202R/L-S LV2020) - List Price: ₹475.00/pc.",
@@ -7743,7 +7743,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT197 (TPGT 090204R/L-S LV2020) - List Price: ₹475.00/pc.",
@@ -7782,7 +7782,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT198 (TCMT 090202 LQ LT2000) - List Price: ₹375.00/pc.",
@@ -7821,7 +7821,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT199 (TCMT 090204 LQ LT2000) - List Price: ₹375.00/pc.",
@@ -7860,7 +7860,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT200 (TCMT 110202 LQ LT2000) - List Price: ₹350.00/pc.",
@@ -7899,7 +7899,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT201 (TCMT 110204 LQ LT2000) - List Price: ₹350.00/pc.",
@@ -7938,7 +7938,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT202 (TCMT 090202 LQ LV2020) - List Price: ₹535.00/pc.",
@@ -7977,7 +7977,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT203 (TCMT 090204 LQ LV2020) - List Price: ₹535.00/pc.",
@@ -8016,7 +8016,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT204 (TCMT 110202 LQ LV2020) - List Price: ₹475.00/pc.",
@@ -8055,7 +8055,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT205 (TCMT 110204 LQ LV2020) - List Price: ₹475.00/pc.",
@@ -8094,7 +8094,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT206 (TCMT 110204 LG LT2000) - List Price: ₹350.00/pc.",
@@ -8133,7 +8133,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT207 (TCMT 110208 LG LT2000) - List Price: ₹350.00/pc.",
@@ -8172,7 +8172,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT208 (TCMT 110204 LG LV2010) - List Price: ₹450.00/pc.",
@@ -8211,7 +8211,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT209 (TCMT 110208 LG LV2010) - List Price: ₹450.00/pc.",
@@ -8250,7 +8250,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT210 (TCMT 110204 LG LV2020) - List Price: ₹450.00/pc.",
@@ -8289,7 +8289,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT211 (TCMT 110208 LG LV2020) - List Price: ₹450.00/pc.",
@@ -8328,7 +8328,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT212 (TCMT 110204 LG LV2310) - List Price: ₹375.00/pc.",
@@ -8367,7 +8367,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT213 (TCMT 110208 LG LV2310) - List Price: ₹375.00/pc.",
@@ -8406,7 +8406,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT214 (TCMT 110204 PC LT8070) - List Price: ₹375.00/pc.",
@@ -8445,7 +8445,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT215 (TCMT 110208 PC LT8070) - List Price: ₹375.00/pc.",
@@ -8484,7 +8484,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT216 (TCMT 16T304 LQ LT2000) - List Price: ₹480.00/pc.",
@@ -8523,7 +8523,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT217 (TCMT 16T308 LQ LT2000) - List Price: ₹480.00/pc.",
@@ -8562,7 +8562,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT218 (TCMT 16T304 LQ LT2310) - List Price: ₹510.00/pc.",
@@ -8601,7 +8601,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT219 (TCMT 16T308 LQ LT2310) - List Price: ₹510.00/pc.",
@@ -8639,7 +8639,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT220 (TNMG 160404 LM LT2800) - List Price: ₹325.00/pc.",
@@ -8677,7 +8677,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT221 (TNMG 160408 LM LT2800) - List Price: ₹325.00/pc.",
@@ -8715,7 +8715,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT222 (TNMG 160412 LM LT2800) - List Price: ₹325.00/pc.",
@@ -8753,7 +8753,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT223 (TNMG 160404 LQ LT2800) - List Price: ₹325.00/pc.",
@@ -8791,7 +8791,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT224 (TNMG 160408 LQ LT2800) - List Price: ₹325.00/pc.",
@@ -8829,7 +8829,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT225 (TNMG 160412 LQ LT2800) - List Price: ₹325.00/pc.",
@@ -8867,7 +8867,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT226 (TNMG 160404 LQ LT3200) - List Price: ₹325.00/pc.",
@@ -8905,7 +8905,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT227 (TNMG 160408 LQ LT3200) - List Price: ₹325.00/pc.",
@@ -8943,7 +8943,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT228 (TNMG 160412 LQ LT3200) - List Price: ₹325.00/pc.",
@@ -8982,7 +8982,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT229 (TNMG 160402 LA LT2527) - List Price: ₹395.00/pc.",
@@ -9021,7 +9021,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT230 (TNMG 160404 LA LT2527) - List Price: ₹395.00/pc.",
@@ -9060,7 +9060,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT231 (TNMG 160408 LA LT2527) - List Price: ₹395.00/pc.",
@@ -9099,7 +9099,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT232 (TNMG 160412 LA LT2527) - List Price: ₹395.00/pc.",
@@ -9138,7 +9138,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT233 (TNMG 160404 LQ LT2000) - List Price: ₹385.00/pc.",
@@ -9177,7 +9177,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT234 (TNMG 160408 LQ LT2000) - List Price: ₹385.00/pc.",
@@ -9216,7 +9216,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT235 (TNMG 160412 LQ LT2000) - List Price: ₹385.00/pc.",
@@ -9255,7 +9255,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT236 (TNMG 160404 MS LT2000) - List Price: ₹385.00/pc.",
@@ -9294,7 +9294,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT237 (TNMG 160408 MS LT2000) - List Price: ₹385.00/pc.",
@@ -9333,7 +9333,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT238 (TNMG 160412 MS LT2000) - List Price: ₹385.00/pc.",
@@ -9372,7 +9372,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT239 (TNMG 160404 MS LV2020) - List Price: ₹435.00/pc.",
@@ -9411,7 +9411,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT240 (TNMG 160408 MS LV2020) - List Price: ₹435.00/pc.",
@@ -9450,7 +9450,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT241 (TNMG 160412 MS LV2020) - List Price: ₹435.00/pc.",
@@ -9489,7 +9489,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT242 (TNMG 160404 LG LT2000) - List Price: ₹385.00/pc.",
@@ -9528,7 +9528,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT243 (TNMG 160408 LG LT2000) - List Price: ₹385.00/pc.",
@@ -9567,7 +9567,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT244 (TNMG 160412 LG LT2000) - List Price: ₹385.00/pc.",
@@ -9606,7 +9606,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT245 (TNMG 160402R/L-S LT2000) - List Price: ₹470.00/pc.",
@@ -9645,7 +9645,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT246 (TNMG 160404R/L-S LT2000) - List Price: ₹470.00/pc.",
@@ -9684,7 +9684,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT247 (TNMG 160408R/L-S LT2000) - List Price: ₹470.00/pc.",
@@ -9723,7 +9723,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT248 (VBGT 110301R/L-S LT2000) - List Price: ₹405.00/pc.",
@@ -9762,7 +9762,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT249 (VBGT 110302R/L-S LT2000) - List Price: ₹405.00/pc.",
@@ -9801,7 +9801,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT250 (VBGT 110304R/L-S LT2000) - List Price: ₹405.00/pc.",
@@ -9840,7 +9840,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT251 (VBGT 110301R/L-S LV2020) - List Price: ₹480.00/pc.",
@@ -9879,7 +9879,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT252 (VBGT 110302R/L-S LT2020) - List Price: ₹480.00/pc.",
@@ -9918,7 +9918,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT253 (VBGT 110304R/L-S LT2020) - List Price: ₹480.00/pc.",
@@ -9957,7 +9957,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT254 (VCGT 110301R/L-S LT2000) - List Price: ₹405.00/pc.",
@@ -9996,7 +9996,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT255 (VCGT 110302R/L-S LT2000) - List Price: ₹405.00/pc.",
@@ -10035,7 +10035,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT256 (VCGT 110304R/L-S LT2000) - List Price: ₹405.00/pc.",
@@ -10074,7 +10074,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT257 (VCGT 110308R/L-S LT2000) - List Price: ₹405.00/pc.",
@@ -10113,7 +10113,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT258 (VCGT 110302R/L-S LV2010) - List Price: ₹480.00/pc.",
@@ -10152,7 +10152,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT259 (VCGT 110304R/L-S LV2010) - List Price: ₹480.00/pc.",
@@ -10191,7 +10191,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT260 (VCGT 110308R/L-S LV2010) - List Price: ₹480.00/pc.",
@@ -10230,7 +10230,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT261 (VBGT 160402R/L-C LT2000) - List Price: ₹590.00/pc.",
@@ -10269,7 +10269,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT262 (VBGT 160404R/L-C LT2000) - List Price: ₹590.00/pc.",
@@ -10308,7 +10308,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT263 (VBGT 160408R/L-C LT2000) - List Price: ₹590.00/pc.",
@@ -10347,7 +10347,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT264 (VBGT 160402R/L-C LV2010) - List Price: ₹610.00/pc.",
@@ -10386,7 +10386,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT265 (VBGT 160404R/L-C LV2010) - List Price: ₹610.00/pc.",
@@ -10425,7 +10425,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT266 (VBGT 160408R/L-C LV2010) - List Price: ₹610.00/pc.",
@@ -10463,7 +10463,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT267 (VNMG 160404 LM LT2800) - List Price: ₹510.00/pc.",
@@ -10501,7 +10501,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT268 (VNMG 160408 LM LT2800) - List Price: ₹510.00/pc.",
@@ -10539,7 +10539,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT269 (VNMG 160412 LM LT2800) - List Price: ₹510.00/pc.",
@@ -10577,7 +10577,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT270 (VNMG 160404 LM LT3200) - List Price: ₹555.00/pc.",
@@ -10615,7 +10615,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT271 (VNMG 160408 LM LT3200) - List Price: ₹555.00/pc.",
@@ -10653,7 +10653,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT272 (VNMG 160412 LM LT3200) - List Price: ₹555.00/pc.",
@@ -10692,7 +10692,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT273 (VNMG 160404 LQ LT2000) - List Price: ₹510.00/pc.",
@@ -10731,7 +10731,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT274 (VNMG 160408 LQ LT2000) - List Price: ₹510.00/pc.",
@@ -10770,7 +10770,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT275 (VNMG 160412 LQ LT2000) - List Price: ₹510.00/pc.",
@@ -10809,7 +10809,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT276 (VNMG 160404 LQ LV2020) - List Price: ₹610.00/pc.",
@@ -10848,7 +10848,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT277 (VNMG 160408 LQ LV2020) - List Price: ₹610.00/pc.",
@@ -10887,7 +10887,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT278 (VNMG 160404 MT LV2010) - List Price: ₹610.00/pc.",
@@ -10926,7 +10926,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT279 (VNMG 160408 MT LV2010) - List Price: ₹610.00/pc.",
@@ -10965,7 +10965,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT280 (VNMG 160412 MT LV2010) - List Price: ₹610.00/pc.",
@@ -11003,7 +11003,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT281 (WNMG 060404 LM LT2800) - List Price: ₹397.00/pc.",
@@ -11041,7 +11041,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT282 (WNMG 060408 LM LT2800) - List Price: ₹397.00/pc.",
@@ -11079,7 +11079,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT283 (WNMG 060412 LM LT2800) - List Price: ₹397.00/pc.",
@@ -11117,7 +11117,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT284 (WNMG 060404 LQ LT2800) - List Price: ₹397.00/pc.",
@@ -11155,7 +11155,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT285 (WNMG 060408 LQ LT2800) - List Price: ₹397.00/pc.",
@@ -11193,7 +11193,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT286 (WNMG 060412 LQ LT2800) - List Price: ₹397.00/pc.",
@@ -11232,7 +11232,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT287 (WNMG 060404 LG LV2010) - List Price: ₹495.00/pc.",
@@ -11271,7 +11271,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT288 (WNMG 060408 LG LV2010) - List Price: ₹495.00/pc.",
@@ -11310,7 +11310,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT289 (WNMG 060404 LG LV2020) - List Price: ₹495.00/pc.",
@@ -11349,7 +11349,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT290 (WNMG 060408 LG LV2020) - List Price: ₹495.00/pc.",
@@ -11388,7 +11388,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT291 (WNGG 060402R/L-C LT2000) - List Price: ₹525.00/pc.",
@@ -11427,7 +11427,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT292 (WNGG 060404R/L-C LT2000) - List Price: ₹525.00/pc.",
@@ -11466,7 +11466,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT293 (WNGG 060408R/L-C  LT2000) - List Price: ₹525.00/pc.",
@@ -11504,7 +11504,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT294 (WNMG 080404 LM LT2800) - List Price: ₹435.00/pc.",
@@ -11542,7 +11542,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT295 (WNMG 080408 LM LT2800) - List Price: ₹435.00/pc.",
@@ -11580,7 +11580,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT296 (WNMG 080412 LM LT2800) - List Price: ₹435.00/pc.",
@@ -11618,7 +11618,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT297 (WNMG 080404 LM LT3200) - List Price: ₹475.00/pc.",
@@ -11656,7 +11656,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT298 (WNMG 080408 LM LT3200) - List Price: ₹475.00/pc.",
@@ -11694,7 +11694,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT299 (WNMG 080412 LM LT3200) - List Price: ₹475.00/pc.",
@@ -11733,7 +11733,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT300 (WNMG 080404 LA LT2527) - List Price: ₹490.00/pc.",
@@ -11772,7 +11772,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT301 (WNMG 080408 LA LT2527) - List Price: ₹490.00/pc.",
@@ -11811,7 +11811,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT302 (WNMG 080412 LA LT2527) - List Price: ₹490.00/pc.",
@@ -11849,7 +11849,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT303 (WNMG 080404 LQ LT2800) - List Price: ₹435.00/pc.",
@@ -11887,7 +11887,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT304 (WNMG 080408 LQ LT2800) - List Price: ₹435.00/pc.",
@@ -11925,7 +11925,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT305 (WNMG 080412 LQ LT2800) - List Price: ₹435.00/pc.",
@@ -11963,7 +11963,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT306 (WNMG 080404 LQ LT3200) - List Price: ₹475.00/pc.",
@@ -12001,7 +12001,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT307 (WNMG 080408 LQ LT3200) - List Price: ₹475.00/pc.",
@@ -12039,7 +12039,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT308 (WNMG 080412 LQ LT3200) - List Price: ₹475.00/pc.",
@@ -12078,7 +12078,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT309 (WNMG 080404 LQ LT2000) - List Price: ₹465.00/pc.",
@@ -12117,7 +12117,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT310 (WNMG 080408 LQ LT2000) - List Price: ₹465.00/pc.",
@@ -12156,7 +12156,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT311 (WNMG 080412 LQ LT2000) - List Price: ₹465.00/pc.",
@@ -12195,7 +12195,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT312 (WNGG 080402R/L-C LT2000) - List Price: ₹575.00/pc.",
@@ -12234,7 +12234,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT313 (WNGG 080404R/L-C LT2000) - List Price: ₹575.00/pc.",
@@ -12273,7 +12273,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT314 (WNGG 080408R/L-C LT2000) - List Price: ₹575.00/pc.",
@@ -12312,7 +12312,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT315 (WBGT 060102R/L -S LT1000) - List Price: ₹410.00/pc.",
@@ -12351,7 +12351,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT316 (WBGT 060104R/L -S LT1000) - List Price: ₹410.00/pc.",
@@ -12390,7 +12390,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT317 (WBGT 060102R/L -S LT2000) - List Price: ₹450.00/pc.",
@@ -12429,7 +12429,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT318 (WBGT 060104R/L -S LT2000) - List Price: ₹450.00/pc.",
@@ -12468,7 +12468,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT319 (WBGT 060102R/L -S LV2010) - List Price: ₹550.00/pc.",
@@ -12507,7 +12507,7 @@ export const CUTTING_INSERTS: CuttingInsert[] = [
       "fn": "0.10 – 0.45 mm/rev",
       "ap": "0.5 – 4.0 mm"
     },
-    "stockStatus": "In Stock (Central Depot Gurugram)",
+    "stockStatus": "On Request",
     "moq": "10 pcs (1 Box)",
     "compatibleHolders": "Compatible ISO Toolholders & Milling Cutters",
     "whatsappMessage": "Hi P.P.S Industrial, please share quotation and bulk tier discount for Order Code LT320 (WBGT 060104R/L- S LV2010) - List Price: ₹550.00/pc.",

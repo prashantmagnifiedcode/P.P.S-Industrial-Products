@@ -120,7 +120,7 @@ export default function RfqModal() {
               Request for Quotation
             </h2>
             <p className="text-xs text-slate-500 font-normal">
-              P.P.S Industrial Products • Sector 5 Gurugram Central Depot
+              P.P.S Industrial Products • B2B Technical Inquiry
             </p>
           </div>
 
@@ -147,7 +147,7 @@ export default function RfqModal() {
                 Quotation Request Dispatched!
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                Thank you, <strong className="text-slate-900">{formData.contactPerson || 'Valued Client'}</strong>. Our tooling commercial team at Sector 5 Gurugram depot has received your specifications.
+                Thank you, <strong className="text-slate-900">{formData.contactPerson || 'Valued Client'}</strong>. Our tooling commercial team has received your specifications.
               </p>
             </div>
 
@@ -285,7 +285,7 @@ export default function RfqModal() {
                   <ShieldCheck size={18} className="text-[#007CC2] shrink-0 mt-0.5" />
                   <div className="text-xs text-slate-600 leading-relaxed font-normal">
                     <strong className="text-slate-900 font-bold block">100% Genuine Certified Carbide &amp; Tooling</strong>
-                    <span>All inserts &amp; holders are genuine OEM products with verified batch test certificates from our Sector 5 Gurugram depot.</span>
+                    <span>All inserts &amp; holders are genuine OEM products supplied with verified batch test certificates.</span>
                   </div>
                 </div>
               </div>

@@ -73,8 +73,8 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
     authorizationTier: 'Tier-1 Direct OEM Distributorship',
     categoryTag: 'Carbide & Ceramic Inserts',
     filterCategory: 'inserts',
-    territory: 'Pan-India & Delhi-NCR Central Depot',
-    scopeSummary: 'Exclusive primary inventory of ISO turning (CNMG, WNMG, TNMG, DNMG), 90° shoulder milling inserts (APMT 1135 / 1604), double-ended grooving inserts (MGMN), and full-profile 60° threading inserts (16ER/IR).',
+    territory: 'Pan-India & Delhi-NCR Supply',
+    scopeSummary: 'Exclusive primary line of ISO turning (CNMG, WNMG, TNMG, DNMG), 90° shoulder milling inserts (APMT 1135 / 1604), double-ended grooving inserts (MGMN), and full-profile 60° threading inserts (16ER/IR).',
     keyProducts: [
       'ISO Turning Inserts (CNMG, WNMG, TNMG, DNMG)',
       'Shoulder Milling Inserts (APMT 1135 & 1604)',
@@ -87,8 +87,8 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
       'Batch Test Certificates (MTC/CoC Provided)',
       'Authentic Hologram Sealed Packaging'
     ],
-    stockHighlights: '5,000+ units in ready stock at Sector 5 Depot',
-    leadTime: 'Same-Day Dispatch (4:30 PM Cutoff)',
+    stockHighlights: 'Available against B2B inquiry & scheduled wholesale dispatch',
+    leadTime: 'Express Dispatch on Confirmed Orders',
     moq: '1 Pack (10 Pcs) for Trial / Bulk Dealer Carton Rates',
     externalUrl: '/inserts',
     whatsappMessage: 'Hi P.P.S Industrial, I would like to inquire about Dealership & Wholesale rates for Lexustec Cutting Inserts.'
@@ -120,8 +120,8 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
       'BSE Listed Manufacturer Standards',
       'OEM Direct Batch Traceability'
     ],
-    stockHighlights: 'Comprehensive diameter stock available for instant order fulfillment',
-    leadTime: 'Ready Stock: Immediate / Custom: 7-10 Days',
+    stockHighlights: 'Full diameter range available on inquiry',
+    leadTime: 'Standard Sizes: Prompt Dispatch / Custom: 7-10 Days',
     moq: 'Single Piece Trial / 10+ Pcs Wholesale Tier',
     externalUrl: 'https://hittco.com/',
     whatsappMessage: 'Hi P.P.S Industrial, please share Hittco Tools Ltd dealership catalog and wholesale pricing structure.'
@@ -139,7 +139,7 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
     authorizationTier: 'Official German Brand Stockist',
     categoryTag: 'Carbide Burrs & Abrasives',
     filterCategory: 'abrasives',
-    territory: 'Authorized Dealer Depot (Delhi-NCR & Pan-India)',
+    territory: 'Authorized Dealer (Delhi-NCR & Pan-India)',
     scopeSummary: 'World-renowned benchmark in industrial surface finishing. Authorized supplier for PFERD tungsten carbide rotary burrs (3CUT, 4CUT, 5CUT, ALU cut), mounted grinding points, ceramic cutting discs, and high-precision deburring files.',
     keyProducts: [
       'Tungsten Carbide Rotary Burrs (Cylindrical ZYA, Ball KUD, Tree RBF)',
@@ -153,8 +153,8 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
       'Made in Germany Precision Tolerances',
       'ISO 9001 & ISO 14001 Quality Certified'
     ],
-    stockHighlights: 'Full size range of 3mm & 6mm shank burrs in stock',
-    leadTime: 'Same-Day Dispatch from Gurugram Depot',
+    stockHighlights: 'Full size range of 3mm & 6mm shank burrs available on inquiry',
+    leadTime: 'Pan-India Express Dispatch',
     moq: 'Pack of 5 or 10 / Master Carton Wholesale Rates',
     externalUrl: 'https://www.pferd.com/',
     whatsappMessage: 'Hi P.P.S Industrial, please share PFERD Germany rotary burr wholesale prices and dealer terms.'
@@ -172,7 +172,7 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
     authorizationTier: 'Official Deburring Partner Line',
     categoryTag: 'Hole Deburring & Countersinking',
     filterCategory: 'deburring',
-    territory: 'Authorized Stockist (Sector 5 Depot)',
+    territory: 'Authorized Partner (Pan-India Supply)',
     scopeSummary: 'Patented through-hole deburring and countersink systems that deburr front and rear edges of cross-holes in a single continuous machine pass without flipping the workpiece, reducing cycle times by up to 70%.',
     keyProducts: [
       'Through-Hole Front & Back Deburring Toolholders',
@@ -186,8 +186,8 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
       'Automotive Cycle Time Reduction Validated',
       'Direct Factory Guaranteed Replacement Spares'
     ],
-    stockHighlights: 'Tool bodies & genuine replacement blade kits always in stock',
-    leadTime: 'Immediate Depot Dispatch',
+    stockHighlights: 'Tool bodies & genuine replacement blade kits available on inquiry',
+    leadTime: 'Express B2B Dispatch',
     moq: '1 Complete Tool Set / Multi-Pack Blades',
     externalUrl: 'https://deburringtools.com/',
     whatsappMessage: 'Hi P.P.S Industrial, please share CP GRAT-EX Deburring Systems catalog and dealership details.'
@@ -219,7 +219,7 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
       'High Thermal Shock Resistance Chemistry',
       'Direct Factory Importer Verification'
     ],
-    stockHighlights: 'Key automotive brake disc & roll turning grades in stock',
+    stockHighlights: 'Key automotive brake disc & roll turning grades available on inquiry',
     leadTime: '1 to 2 Business Days',
     moq: '1 Pack (10 Pcs)',
     whatsappMessage: 'Hi P.P.S Industrial, I would like to inquire about Union Materials Ceramic & PCBN inserts wholesale availability.'
@@ -251,8 +251,8 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
       'Vacuum Heat Treatment 58-62 HRC',
       'Custom Dimensions to OEM Engineering Drawings'
     ],
-    stockHighlights: 'Standard length guillotine shears & slitting saws in ready stock',
-    leadTime: 'Ready Stock: 24h / Custom Blades: 10-14 Days',
+    stockHighlights: 'Standard length guillotine shears & slitting saws available on inquiry',
+    leadTime: 'Standard Sizes: Prompt Dispatch / Custom Blades: 10-14 Days',
     moq: '1 Pair / Blade Set',
     whatsappMessage: 'Hi P.P.S Industrial, please share Jaldhara Small Tools blade dealership prices and fabrication lead times.'
   },
@@ -283,7 +283,7 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
       'Original Vargus High-Purity Steel Standard',
       '100% Guaranteed Genuine Blades & Collets'
     ],
-    stockHighlights: 'High-volume blade multipacks (10/50 pcs) & Mango sets in stock',
+    stockHighlights: 'High-volume blade multipacks (10/50 pcs) & Mango sets available on inquiry',
     leadTime: 'Same-Day Dispatch',
     moq: 'Single Set / Wholesale Carton (10 Sets)',
     externalUrl: 'https://www.vargus.com/en/product-lines/shaviv/',
@@ -294,7 +294,7 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
 const FAQS = [
   {
     q: 'How does the P.P.S Industrial Products Dealership Program work?',
-    a: 'P.P.S Industrial Products acts as the authorized Tier-1 master distributor and stockist for premier cutting tool brands like Lexustec, Hittco, PFERD, and CP GRAT-EX. Through our dealership program, regional industrial suppliers, tool rooms, CNC job shops, and wholesale traders gain access to direct factory-tier wholesale pricing, ready inventory from our Sector 5 Gurugram depot, guaranteed 100% genuine OEM tooling with test certificates, and full technical application support.'
+    a: 'P.P.S Industrial Products acts as the authorized Tier-1 master distributor for premier cutting tool brands like Lexustec, Hittco, PFERD, and CP GRAT-EX. Through our dealership program, regional industrial suppliers, tool rooms, CNC job shops, and wholesale traders gain access to direct factory-tier wholesale pricing, pan-India dispatch support, guaranteed 100% genuine OEM tooling with test certificates, and full technical application support.'
   },
   {
     q: 'What are the Minimum Order Quantities (MOQs) for dealership pricing?',
@@ -306,7 +306,7 @@ const FAQS = [
   },
   {
     q: 'How fast are wholesale dealership orders dispatched?',
-    a: 'We maintain over 10,000 SKUs in continuous ready stock at our central depot in Sector 5, Gurugram. All in-stock orders confirmed before 4:30 PM IST are dispatched on the same business day via our express courier and cargo logistics partners (Delhivery, TCI Express, SafeXpress, Blue Dart).'
+    a: 'Confirmed wholesale orders are processed promptly and dispatched Pan-India via our express courier and cargo logistics partners (Delhivery, TCI Express, SafeXpress, Blue Dart), with exact lead times shared upon inquiry.'
   },
   {
     q: 'Can our customers receive technical machining & cutting data support?',
@@ -727,7 +727,7 @@ export default function DealershipPage() {
             </h2>
 
             <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto font-normal leading-relaxed">
-              Connect with our Gurugram Central Depot today. Our commercial tooling team will configure your wholesale dealer price list and assign your territory manager immediately.
+              Connect with P.P.S Industrial Products today. Our commercial tooling team will configure your wholesale dealer price list and assign your territory manager immediately.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">

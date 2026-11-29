@@ -36,7 +36,7 @@ export default function Footer() {
                 Facing CNC Line Stoppage or Critical Tool Wear in Delhi-NCR?
               </h3>
               <p className="text-xs sm:text-sm text-white/90 leading-relaxed font-medium">
-                Our Sector 5 Gurugram depot holds extensive safety stock of standard TNMG/CNMG inserts, BT40 chucks, and end mills for express dispatch Pan India.
+                Contact our technical team for urgent requirements of standard TNMG/CNMG inserts, BT40 chucks, and end mills with Pan-India dispatch.
               </p>
             </div>
 
@@ -322,7 +322,7 @@ export default function Footer() {
             <div className="flex items-center gap-3 text-[11px] font-medium text-slate-400">
               <span className="text-emerald-500">GST Active Supplier</span>
               <span>•</span>
-              <span>Gurugram Central Depot</span>
+              <span>Gurugram, Haryana</span>
               <span>•</span>
               <span>Pan India Delivery</span>
             </div>

@@ -182,7 +182,7 @@ export default function AboutSection() {
                   Available on IndiaMART
                 </h4>
                 <p className="text-xs text-slate-500 line-clamp-1 sm:line-clamp-2 mt-0.5">
-                  Explore 5,000+ cutting tools &amp; instant direct wholesale quotes
+                  Explore cutting tools catalog &amp; instant direct wholesale quotes
                 </p>
               </div>
             </div>

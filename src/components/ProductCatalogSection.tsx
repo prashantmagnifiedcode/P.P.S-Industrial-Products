@@ -138,7 +138,7 @@ export default function ProductCatalogSection() {
           <div className="space-y-3 max-w-3xl text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f0f8fc] border border-[#bde2f5] text-[#007CC2] text-xs font-bold uppercase tracking-wider shadow-2xs">
               <span className="w-2 h-2 rounded-full bg-[#007CC2]" />
-              <span>Direct Central Depot Inventory • Sector 5 Gurugram</span>
+              <span>Authorized CNC Tooling &amp; Deburring Catalog</span>
             </div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
@@ -146,7 +146,7 @@ export default function ProductCatalogSection() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Direct authorized inventory supplying authentic tungsten carbide inserts, solid micro-grain end mills, balanced collet chuck arbors, and official <strong>CP GRAT-EX® deburring &amp; countersink systems</strong> sourced directly from <a href="https://deburringtools.com/" target="_blank" rel="noopener noreferrer" className="text-[#007CC2] font-semibold underline hover:text-[#005688]">deburringtools.com</a>.
+              Authorized supplier of authentic tungsten carbide inserts, solid micro-grain end mills, balanced collet chuck arbors, and official <strong>CP GRAT-EX® deburring &amp; countersink systems</strong> sourced directly from <a href="https://deburringtools.com/" target="_blank" rel="noopener noreferrer" className="text-[#007CC2] font-semibold underline hover:text-[#005688]">deburringtools.com</a>.
             </p>
           </div>
 

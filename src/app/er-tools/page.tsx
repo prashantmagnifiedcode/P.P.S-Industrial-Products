@@ -52,7 +52,7 @@ const COLLET_SERIES: ColletSeriesData[] = [
     runout: '< 0.005 mm',
     standard: 'DIN 6499B / ISO 15488',
     application: 'High-speed micro-drilling, PCB routing, miniature engraving spindles',
-    stockStatus: 'In Stock (Central Depot)',
+    stockStatus: 'On Request',
     popularSizes: ['1.0mm', '2.0mm', '3.0mm', '3.175mm (1/8")', '4.0mm', '6.0mm']
   },
   {
@@ -64,7 +64,7 @@ const COLLET_SERIES: ColletSeriesData[] = [
     runout: '< 0.005 mm',
     standard: 'DIN 6499B / ISO 15488',
     application: 'Small diameter end mills, Swiss-type CNC lathes, tapping & reaming',
-    stockStatus: 'In Stock (Central Depot)',
+    stockStatus: 'On Request',
     popularSizes: ['2.0mm', '3.0mm', '4.0mm', '6.0mm', '8.0mm', '10.0mm']
   },
   {
@@ -76,7 +76,7 @@ const COLLET_SERIES: ColletSeriesData[] = [
     runout: '< 0.005 mm',
     standard: 'DIN 6499B / ISO 15488',
     application: 'General VMC milling, drilling, center drills & reamers up to 13mm',
-    stockStatus: 'In Stock (Central Depot)',
+    stockStatus: 'On Request',
     popularSizes: ['4.0mm', '6.0mm', '8.0mm', '10.0mm', '12.0mm', '13.0mm']
   },
   {
@@ -88,7 +88,7 @@ const COLLET_SERIES: ColletSeriesData[] = [
     runout: '< 0.005 mm',
     standard: 'DIN 6499B / ISO 15488',
     application: 'Mid-size CNC milling, roughing cutters, drills and tapping shanks',
-    stockStatus: 'In Stock (Central Depot)',
+    stockStatus: 'On Request',
     popularSizes: ['6.0mm', '8.0mm', '10.0mm', '12.0mm', '14.0mm', '16.0mm']
   },
   {
@@ -100,7 +100,7 @@ const COLLET_SERIES: ColletSeriesData[] = [
     runout: '< 0.005 mm',
     standard: 'DIN 6499B / ISO 15488',
     application: 'Industry standard for BT40 machining centers, heavy end milling & boring',
-    stockStatus: 'In Stock (Central Depot)',
+    stockStatus: 'On Request',
     popularSizes: ['6.0mm', '8.0mm', '10.0mm', '12.0mm', '16.0mm', '20.0mm']
   },
   {
@@ -112,7 +112,7 @@ const COLLET_SERIES: ColletSeriesData[] = [
     runout: '< 0.005 mm',
     standard: 'DIN 6499B / ISO 15488',
     application: 'Heavy roughing, large diameter shank clamping, BT50 tooling setups',
-    stockStatus: 'In Stock (Central Depot)',
+    stockStatus: 'On Request',
     popularSizes: ['10.0mm', '12.0mm', '16.0mm', '20.0mm', '25.0mm', '26.0mm']
   },
   {
@@ -150,7 +150,7 @@ export default function ErToolsPage() {
       description: specs,
       materials: ['P', 'M', 'K', 'N', 'S', 'H'],
       tolerance: '< 0.005mm',
-      stock: 'In Stock (Gurugram Depot)',
+      stock: 'On Request',
       rating: 5,
       inStock: true,
       featured: true,
@@ -199,7 +199,7 @@ export default function ErToolsPage() {
               <div className="max-w-3xl space-y-4 text-left">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 border border-white/25 text-white text-xs font-bold uppercase tracking-wider backdrop-blur-xs shadow-xs">
                   <span className="w-2 h-2 rounded-full bg-amber-300 animate-pulse" />
-                  <span>DIN 6499 / ISO 15488 Certified • Gurugram Depot</span>
+                  <span>DIN 6499 / ISO 15488 Certified • Precision Toolholding</span>
                 </div>
 
                 <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight">
@@ -222,7 +222,7 @@ export default function ErToolsPage() {
                   </span>
                   <span className="px-3 py-1.5 rounded-xl bg-white/15 border border-white/25 text-xs text-white font-bold flex items-center gap-1.5 shadow-xs backdrop-blur-xs">
                     <Check size={14} className="text-amber-300" />
-                    Same-Day Depot Dispatch
+                    Pan-India Express Dispatch
                   </span>
                 </div>
               </div>
@@ -611,7 +611,7 @@ export default function ErToolsPage() {
 
                       <div className="space-y-1.5 mb-4">
                         <span className="text-[11px] font-black uppercase tracking-wider text-black block">
-                          Stocked Bore Sizes:
+                          Standard Bore Sizes:
                         </span>
                         <div className="flex flex-wrap gap-1.5">
                           {item.popularSizes.map(sz => (
@@ -692,7 +692,7 @@ export default function ErToolsPage() {
                   Complete Toolholding Ecosystem
                 </h3>
                 <p className="text-xs sm:text-sm text-black/85 leading-relaxed font-medium">
-                  Full stock of collets, balanced clamping nuts (standard, mini, bearing), BT40/BT50 holders, pull studs, and torque spanner wrenches ready for immediate depot dispatch.
+                  Complete range of collets, balanced clamping nuts (standard, mini, bearing), BT40/BT50 holders, pull studs, and torque spanner wrenches available on inquiry.
                 </p>
               </div>
             </div>

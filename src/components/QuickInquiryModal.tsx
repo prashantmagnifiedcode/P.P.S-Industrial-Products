@@ -239,7 +239,7 @@ export default function QuickInquiryModal() {
                 </h3>
                 
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                  Drop your contact number below. Our Sector 5 Gurugram sales engineers will connect with direct dispatch pricing and stock availability.
+                  Drop your contact number below. Our sales engineers will connect with pricing and lead time details.
                 </p>
               </div>
             </div>
@@ -258,7 +258,7 @@ export default function QuickInquiryModal() {
                       Requirement Received!
                     </h4>
                     <p className="text-xs sm:text-sm text-slate-600 max-w-sm mx-auto leading-relaxed">
-                      Our tooling engineering desk in Sector 5 Gurugram has received your inquiry. We will contact you at <strong className="text-slate-900">{phone}</strong> within 15 minutes.
+                      Our tooling engineering desk has received your inquiry. We will contact you at <strong className="text-slate-900">{phone}</strong> within 15 minutes.
                     </p>
                   </div>
 
@@ -352,7 +352,7 @@ export default function QuickInquiryModal() {
                     </span>
                     <span className="inline-flex items-center gap-1">
                       <ShieldCheck size={12} className="text-slate-500" />
-                      <span>Direct Depot Stock</span>
+                      <span>OEM Genuine Tooling</span>
                     </span>
                     <span className="inline-flex items-center gap-1">
                       <Phone size={12} className="text-slate-500" />

@@ -26,7 +26,7 @@ const SLIDES: Slide[] = [
   {
     id: 'slide-threading',
     image: '/hero/hero-threading-studio.jpg',
-    badge: 'Gurugram Depot • 10,000+ Industrial SKUs',
+    badge: 'Precision CNC Turning & Threading Solutions',
     title: 'Precision Carbide',
     titleHighlight: 'Threading Inserts',
     subtitle: 'Internal & external profile carbide threading inserts for CNC lathe machining.',

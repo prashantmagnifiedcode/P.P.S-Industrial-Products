@@ -92,7 +92,7 @@ export default function ToolingOverviewPage() {
             <div className="text-center mx-auto max-w-4xl">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-cyan-300 text-xs font-bold uppercase tracking-wider mb-3">
                 <Sparkles size={12} className="text-cyan-300" />
-                <span>Sector 5 Gurugram Central Depot Stock</span>
+                <span>Industrial CNC Tooling &amp; Holders Catalog</span>
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black text-white tracking-tight leading-tight drop-shadow-[0_6px_28px_rgba(0,0,0,0.95)]">
@@ -128,7 +128,7 @@ export default function ToolingOverviewPage() {
                   className="px-4 py-2 rounded-xl bg-[#007CC2] hover:bg-[#006aa6] text-white text-xs font-bold flex items-center gap-1.5 shadow-md shadow-[#007CC2]/30 transition-all hover:scale-105 active:scale-95 shrink-0"
                 >
                   <TableProperties size={13} />
-                  <span>View 500+ Inserts Table</span>
+                  <span>View Cutting Inserts Table</span>
                 </Link>
               </div>
             </div>
@@ -141,10 +141,10 @@ export default function ToolingOverviewPage() {
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
               <span className="font-semibold text-slate-900">
-                Authorized Master Stockist:
+                Authorized Industrial Supplier:
               </span>
               <span className="text-slate-600">
-                12 core tooling categories with express dispatch Pan India.
+                12 core tooling categories with technical support and express dispatch Pan India.
               </span>
             </div>
             <a

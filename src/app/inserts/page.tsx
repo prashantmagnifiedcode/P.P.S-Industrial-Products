@@ -204,7 +204,7 @@ function InsertsContent() {
             <div className="text-center mx-auto space-y-2">
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/90 border border-slate-200/90 text-slate-700 text-xs font-bold uppercase tracking-wider shadow-2xs backdrop-blur-md">
                 <Sparkles size={13} className="text-[#007CC2]" />
-                <span>Direct Factory Wholesale Inventory • Sector 5 Gurugram Depot</span>
+                <span>Technical ISO Cutting Inserts Catalog • P.P.S Industrial Products</span>
               </div>
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black text-slate-900 tracking-tight leading-tight">
                 Cutting <span className="text-[#007CC2]">Inserts</span>

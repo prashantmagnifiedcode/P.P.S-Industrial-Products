@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const standards = cat.popularStandards.slice(0, 4).join(', ');
   return pageMetadata({
     title: { absolute: `${cat.titlePrefix} ${cat.titleHighlight} Supplier in Gurugram | P.P.S Industrial Products` },
-    description: `${cat.subtitle} In stock at Sector 5 Gurugram – ${standards}. Genuine brands, bulk B2B pricing, pan-India dispatch. Call ${SITE.phoneDisplay}.`,
+    description: `${cat.subtitle} – ${standards}. Genuine OEM brands, bulk B2B pricing, pan-India dispatch. Call ${SITE.phoneDisplay}.`,
     path: `/tooling/${slug}`,
     image: cat.heroImage,
     keywords: [

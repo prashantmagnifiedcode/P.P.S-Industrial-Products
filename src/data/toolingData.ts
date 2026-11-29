@@ -1,4 +1,4 @@
-﻿export interface ToolingItem {
+export interface ToolingItem {
   id: string;
   code: string;
   name: string;
@@ -481,7 +481,7 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
     titlePrefix: 'Indexable U-Drills',
     titleHighlight: '(2D – 5D Depth)',
     categoryLabel: 'Milling & Holemaking',
-    badge: 'High-Penetration Solid Drilling • Sector 5 Stock',
+    badge: 'High-Penetration Solid Drilling • Indexable U-Drill',
     subtitle: 'Through-coolant indexable insert drills for direct high-speed holemaking into solid metal without pilot drilling, offering 2D, 3D, 4D, and 5D drilling depths.',
     heroImage: '/lexustec/inserts-hero-bg.jpg',
     popularStandards: ['WCMX Series', 'SPGT / SPMT', '2D Short Series', '3D General Series', '5D Deep Hole', 'Through Coolant Dual Port'],

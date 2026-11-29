@@ -36,7 +36,7 @@ const CHANNELS = [
 const ASSURANCES = [
   { icon: BadgeCheck, title: 'Authorized dealer', text: 'Genuine tools from Lexustec, Hittco, PFERD, CP Grat-Ex and more.' },
   { icon: ShieldCheck, title: 'GST invoice', text: 'GST-registered supplier with proper billing on every order.' },
-  { icon: Truck, title: 'Same-day dispatch', text: 'In-stock items dispatched the same day across India.' },
+  { icon: Truck, title: 'Express dispatch', text: 'Orders dispatched promptly across India.' },
   { icon: Wrench, title: 'Application support', text: 'Help choosing the right insert grade, geometry and cutting data.' },
 ];
 

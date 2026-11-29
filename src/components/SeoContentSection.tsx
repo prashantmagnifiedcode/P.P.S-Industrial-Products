@@ -60,11 +60,11 @@ const CATEGORIES: { title: string; icon: LucideIcon; href: string; text: string 
 const FAQS = [
   {
     q: 'Where can I buy carbide inserts and cutting tools in Gurugram?',
-    a: `P.P.S Industrial Products stocks carbide inserts, end mills, drills, tool holders and abrasives at our depot near Sector 5, Gurugram (Haryana 122001). Walk in Mon–Sat 8:30 AM – 7:30 PM, or call / WhatsApp ${SITE.phoneDisplay} for an instant quote.`,
+    a: `P.P.S Industrial Products supplies carbide inserts, end mills, drills, tool holders and abrasives from Gurugram (Haryana 122001). Reach us Mon–Sat 8:30 AM – 7:30 PM, or call / WhatsApp ${SITE.phoneDisplay} for an instant quote.`,
   },
   {
     q: 'Do you deliver cutting tools outside Gurugram?',
-    a: 'Yes. We serve Manesar, IMT, Bawal, Dharuhera, Faridabad, Delhi, Noida and dispatch pan-India by courier — most in-stock orders are dispatched the same day.',
+    a: 'Yes. We serve Manesar, IMT, Bawal, Dharuhera, Faridabad, Delhi, Noida and dispatch pan-India by express courier.',
   },
   {
     q: 'Which brands of cutting tools do you supply?',
@@ -104,9 +104,9 @@ export default function SeoContentSection() {
           </h1>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
             Since {SITE.foundingYear}, P.P.S Industrial Products has been the go-to cutting tools dealer for CNC machine shops,
-            auto-component makers and toolrooms across Gurugram, Manesar and Delhi NCR. We stock turning, milling, threading
+            auto-component makers and toolrooms across Gurugram, Manesar and Delhi NCR. We supply turning, milling, threading
             and grooving inserts, solid carbide end mills, drills, tool holders and abrasives from authorized brands — with
-            expert application support and same-day dispatch across India.
+            expert application support and pan-India dispatch.
           </p>
         </div>
 
