@@ -62,7 +62,7 @@ export default function ContactSection() {
             Let&rsquo;s Start a <span className="bg-gradient-to-r from-[#007CC2] via-[#006aa6] to-[#004f7c] bg-clip-text text-transparent">Conversation</span>
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
-            Drop your requirements below for factory-direct tooling quotes, emergency NCR buffer dispatches, or locate our Gurugram central depot.
+            Drop your requirements below for factory-direct tooling quotes, express NCR dispatches, or locate our Gurugram shop.
           </p>
         </div>
 
@@ -205,7 +205,7 @@ export default function ContactSection() {
                       </div>
                       <div>
                         <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                          Headquarters &amp; Central Depot
+                          Shop &amp; Office Address
                         </div>
                         <div className="text-xs font-bold text-slate-900 leading-snug">
                           {SITE.addressLines.join(' ')}
@@ -251,22 +251,22 @@ export default function ContactSection() {
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
-                    allowFullScreen={false}
+                    allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    className="w-full h-full"
+                    className="w-full h-full grayscale hover:grayscale-0 transition-all duration-500"
                   />
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
                   <div>
-                    <div className="font-bold text-slate-900">Sector 5 Central Depot</div>
+                    <div className="font-bold text-slate-900">P.P.S Industrial Products</div>
                     <div className="text-[11px] text-slate-500 mt-0.5">
-                      Main Sheetla Mata Road, Gurugram • Pan India Dispatch Hub
+                      7, Shop 3, behind Sector 5, Part- 6, Gurgaon Village, Sector 6, Gurugram
                     </div>
                   </div>
                   <a
-                    href="https://maps.google.com/?q=Sheetla+Mata+Road+Sector+5+Gurugram+122001"
+                    href={SITE.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-3.5 py-2 rounded-xl bg-[#007CC2] hover:bg-[#006aa6] text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-2xs transition-colors shrink-0"

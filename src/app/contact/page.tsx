@@ -104,7 +104,7 @@ export default function ContactPage() {
 
               <aside className="lg:col-span-5 space-y-6">
                 <div className="rounded-xl border border-slate-200 bg-slate-50 p-6">
-                  <h2 className="text-lg font-bold text-slate-900">Visit our depot</h2>
+                  <h2 className="text-lg font-bold text-slate-900">Visit our shop</h2>
 
                   <div className="mt-5 flex gap-3">
                     <MapPin size={18} className="mt-0.5 shrink-0 text-[#007CC2]" />
@@ -163,8 +163,9 @@ export default function ContactPage() {
                 <iframe
                   title={`${SITE.name} location on Google Maps`}
                   src={SITE.mapsEmbed}
-                  className="block h-[320px] sm:h-[420px] w-full"
+                  className="block h-[320px] sm:h-[420px] w-full grayscale hover:grayscale-0 transition-all duration-500"
                   style={{ border: 0 }}
+                  allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 />

@@ -16,22 +16,21 @@ export const SITE = {
   logo: '/ppslogo.png',
   ogImage: '/hero-banner.jpg',
   address: {
-    streetAddress: 'Office No.4, Behind Petrol Pump, Near Sec-5, Part-VI, Main Sheetla Mata Road',
+    streetAddress: '7, Shop 3, behind Sector 5, Part- 6, Gurgaon Village, Sector 6',
     addressLocality: 'Gurugram',
     addressRegion: 'Haryana',
     postalCode: '122001',
     addressCountry: 'IN',
   },
-  addressLines: ['Office No.4, Behind Petrol Pump,', 'Near Sec-5, Part-VI, Main Sheetla Mata Road,', 'Gurugram, Haryana 122001'],
+  addressLines: ['7, Shop 3, behind Sector 5, Part- 6,', 'Gurgaon Village, Sector 6,', 'Gurugram, Haryana 122001'],
   hours: [
     { days: 'Monday – Saturday', time: '8:30 AM – 7:30 PM' },
     { days: 'Sunday', time: 'Closed' },
   ],
-  mapsUrl: 'https://maps.google.com/?q=Sheetla+Mata+Road+Sector+5+Gurugram+122001',
+  mapsUrl: 'https://maps.google.com/?q=28.4792386,77.0249392',
   mapsEmbed:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3508.384639912759!2d77.02441117549377!3d28.459500075759735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19d5828859bf%3A0xc39f82d2b512c1e7!2sSheetla%20Mata%20Rd%2C%20Sector%205%2C%20Gurugram%2C%20Haryana%20122001!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
-  // Approximate coordinates for Sector 5, Gurugram. Replace with exact pin from Google Business Profile.
-  geo: { latitude: 28.4746, longitude: 77.0169 },
+    'https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d1174.182869286186!2d77.0245294582139!3d28.47950496851649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x390d19c5828b2883%3A0x3c3d2a5ebd9dc5c9!2s7%2C%20Shop%203%2C%20behind%20Sector%205%2C%20Part-%206%2C%20Gurgaon%20Village%2C%20Sector%206%2C%20Gurugram%2C%20Haryana%20122001!3m2!1d28.4792386!2d77.02493919999999!5e0!3m2!1sen!2sin!4v1762071829793!5m2!1sen!2sin',
+  geo: { latitude: 28.4792386, longitude: 77.0249392 },
   sameAs: ['https://www.indiamart.com/pps-industrialproducts/'],
   brands: [
     'Lexustec',

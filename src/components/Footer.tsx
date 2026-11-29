@@ -16,6 +16,7 @@ import {
   ExternalLink
 } from 'lucide-react';
 import { useRfq } from '@/context/RfqContext';
+import { SITE } from '@/lib/site';
 
 export default function Footer() {
   const { openRfqModal } = useRfq();
@@ -239,7 +240,7 @@ export default function Footer() {
                   Headquarters
                 </h4>
                 <a
-                  href="https://maps.google.com/?q=Sheetla+Mata+Road+Sector+5+Gurugram+122001"
+                  href={SITE.mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[10px] font-bold text-slate-400 hover:text-[#38bdf8] flex items-center gap-1 transition-colors"
@@ -252,18 +253,18 @@ export default function Footer() {
               {/* Embedded Interactive Map Card with Direct Navigation */}
               <div className="relative rounded-xl overflow-hidden border border-neutral-800 h-28 sm:h-32 w-full bg-neutral-900 shadow-sm group">
                 <iframe
-                  title="P.P.S Industrial Products Depot Location"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3508.384639912759!2d77.02441117549377!3d28.459500075759735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19d5828859bf%3A0xc39f82d2b512c1e7!2sSheetla%20Mata%20Rd%2C%20Sector%205%2C%20Gurugram%2C%20Haryana%20122001!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                  title="P.P.S Industrial Products Location"
+                  src={SITE.mapsEmbed}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
-                  allowFullScreen={false}
+                  allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  className="w-full h-full opacity-90 group-hover:opacity-100 transition-opacity"
+                  className="w-full h-full grayscale hover:grayscale-0 transition-all duration-500"
                 />
                 <a
-                  href="https://maps.google.com/?q=Sheetla+Mata+Road+Sector+5+Gurugram+122001"
+                  href={SITE.mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-black/85 hover:bg-[#007CC2] text-white border border-white/20 text-[10px] font-bold backdrop-blur-xs flex items-center gap-1 shadow-sm transition-colors"
@@ -280,8 +281,8 @@ export default function Footer() {
                 <div className="flex items-start gap-2">
                   <MapPin size={15} className="text-[#38bdf8] shrink-0 mt-0.5" />
                   <div className="text-slate-300 leading-relaxed">
-                    <strong className="text-white block font-semibold">Office No.4, Behind Petrol Pump,</strong>
-                    Near Sec-5, Part-VI, Main Sheetla Mata Road, Gurugram, Haryana - 122001, India
+                    <strong className="text-white block font-semibold">7, Shop 3, behind Sector 5, Part- 6,</strong>
+                    Gurgaon Village, Sector 6, Gurugram, Haryana 122001, India
                   </div>
                 </div>
 

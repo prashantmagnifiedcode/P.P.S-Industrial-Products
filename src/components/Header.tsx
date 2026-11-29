@@ -112,10 +112,11 @@ const BRAND_PRODUCTS: BrandProductNavItem[] = [
     href: '#blades',
     logo: (
       <Image
-        src="/jaldhara-logo.svg"
+        src="/jaldhara-logo.png"
         alt="Jaldhara Small Tools"
-        width={95}
-        height={22}
+        width={24}
+        height={24}
+        unoptimized
         className="h-4.5 w-auto object-contain max-w-[95px]"
       />
     ),
@@ -561,7 +562,7 @@ export default function Header({ isScrolled: propIsScrolled }: HeaderProps = {})
                       <div className="rounded-xl bg-[#f0f8fc] border border-[#bde2f5] p-4 flex flex-col justify-between">
                         <div>
                           <div className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#007CC2]/15 text-[#007CC2] text-[10px] font-bold uppercase tracking-wider mb-2">
-                            <span>Sector 5 Gurugram Hub</span>
+                            <span>Sector 6 (Behind Sec-5), Gurugram</span>
                           </div>
                           <h4 className="font-bold text-slate-900 text-xs mb-1">
                             Urgent Tooling Breakdown Dispatch
@@ -725,10 +726,11 @@ export default function Header({ isScrolled: propIsScrolled }: HeaderProps = {})
                           >
                             <div className="w-full h-15 sm:h-16 rounded-lg bg-slate-50/80 group-hover:bg-white border border-slate-100 group-hover:border-[#bde2f5] p-2.5 flex items-center justify-center transition-all duration-200 shadow-2xs group-hover:shadow-xs">
                               <Image
-                                src="/jaldhara-logo.svg"
+                                src="/jaldhara-logo.png"
                                 alt="Jaldhara Small Tools"
-                                width={120}
+                                width={30}
                                 height={30}
+                                unoptimized
                                 className="max-h-7 sm:max-h-8 w-auto max-w-[105px] object-contain group-hover:scale-105 transition-transform duration-200"
                               />
                             </div>
@@ -764,7 +766,7 @@ export default function Header({ isScrolled: propIsScrolled }: HeaderProps = {})
                       <div className="px-5 py-3 bg-[#f8fafc] border-t border-slate-200/90 flex flex-wrap items-center justify-between gap-3 text-xs">
                         <div className="flex items-center gap-2 text-black font-semibold">
                           <ShieldCheck size={15} className="text-[#007CC2]" />
-                          <span>Sector 5 Gurugram Depot • Pan-India Express Courier</span>
+                          <span>Sector 6, Gurugram • Pan-India Express Courier</span>
                         </div>
                         <div className="flex items-center gap-4">
                           <a
@@ -1186,7 +1188,7 @@ export default function Header({ isScrolled: propIsScrolled }: HeaderProps = {})
                 <div className="p-3.5 rounded-xl bg-[#f0f8fc] border border-[#bde2f5] space-y-2 text-xs">
                   <div className="flex items-center gap-2 font-bold text-slate-900">
                     <MapPin size={14} className="text-[#007CC2]" />
-                    <span>Sector 5 Depot, Gurugram</span>
+                    <span>Sector 6 (Behind Sec-5), Gurugram</span>
                   </div>
                   <p className="text-[11px] text-slate-600 leading-relaxed">
                     Same-Day Express Courier & Dispatch Pan India.
@@ -1430,7 +1432,7 @@ export default function Header({ isScrolled: propIsScrolled }: HeaderProps = {})
                     </div>
 
                     <p className="text-[10px] text-center text-slate-500 pt-1">
-                      Direct Spindle Support: Sector 5 Gurugram Depot • Response in &lt; 30 mins
+                      Direct Spindle Support: Sector 6, Gurugram • Response in &lt; 30 mins
                     </p>
                   </form>
                 </>

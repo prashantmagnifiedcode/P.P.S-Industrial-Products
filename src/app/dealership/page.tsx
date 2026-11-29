@@ -230,7 +230,7 @@ const AUTHORIZED_BRANDS: DealershipBrand[] = [
     legalEntity: 'Jaldhara Small Tools Pvt. Ltd.',
     country: 'India',
     estYear: 'Est. 1985',
-    logo: '/jaldhara-logo.svg',
+    logo: '/jaldhara-logo.png',
     logoType: 'image',
     bannerImage: '/jaldhara-banner.jpg',
     dealershipStatus: 'Authorized Distributor & Stockist',

@@ -34,7 +34,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     initials: 'CS',
     name: 'Customer Support Hub',
     role: 'EXECUTIVE SUPPORT OFFICER',
-    location: 'Sector 5 Depot, Gurugram',
+    location: 'Sector 6, Gurugram',
     phone: '+919350509134',
     email: 'ppsindustrialproducts@yahoo.in',
     whatsappMessage: 'Hi P.P.S Support, I need help with tooling availability and order status.',

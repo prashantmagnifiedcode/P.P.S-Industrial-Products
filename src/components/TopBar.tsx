@@ -10,7 +10,7 @@ export default function TopBar() {
         {/* Left Section: Sector 5 Depot & Dispatch Notice */}
         <div className="flex items-center gap-2 text-white/95 font-medium text-[11px] whitespace-nowrap">
           <MapPin size={13} className="text-white shrink-0" />
-          <span className="font-bold">Sector 5 Depot, Gurugram</span>
+          <span className="font-bold">Sector 6 (Behind Sec-5), Gurugram</span>
           <span className="text-white/40">•</span>
           <span>Express Pan India Dispatch</span>
         </div>

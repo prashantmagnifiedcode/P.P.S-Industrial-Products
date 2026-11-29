@@ -140,10 +140,11 @@ const PARTNERS: Partner[] = [
     renderLogo: () => (
       <div className="flex items-center justify-center w-full h-11 px-2">
         <Image
-          src="/jaldhara-logo.svg"
+          src="/jaldhara-logo.png"
           alt="Jaldhara Small Tools Official Logo"
-          width={160}
-          height={35}
+          width={36}
+          height={36}
+          unoptimized
           className="h-7 sm:h-8 w-auto object-contain max-w-[135px]"
         />
       </div>
