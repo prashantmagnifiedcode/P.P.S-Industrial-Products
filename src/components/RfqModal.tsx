@@ -307,7 +307,7 @@ export default function RfqModal() {
                       <input
                         type="text"
                         required
-                        placeholder="e.g. Apex Precision Engineering"
+                        placeholder="Enter company or workshop name"
                         value={formData.companyName}
                         onChange={(e) => setFormData({ ...formData, companyName: e.target.value })}
                         className="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"
@@ -324,7 +324,7 @@ export default function RfqModal() {
                       <input
                         type="text"
                         required
-                        placeholder="e.g. Rajesh Sharma"
+                        placeholder="Enter contact person name"
                         value={formData.contactPerson}
                         onChange={(e) => setFormData({ ...formData, contactPerson: e.target.value })}
                         className="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"
@@ -341,7 +341,7 @@ export default function RfqModal() {
                       <input
                         type="tel"
                         required
-                        placeholder="+91 9811X XXXXX"
+                        placeholder="Enter 10-digit mobile number"
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         className="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"
@@ -358,7 +358,7 @@ export default function RfqModal() {
                       <input
                         type="email"
                         required
-                        placeholder="purchase@apexprecision.com"
+                        placeholder="Enter official email address"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         className="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"

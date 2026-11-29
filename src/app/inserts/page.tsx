@@ -434,11 +434,6 @@ function InsertsContent() {
                 </span>
               )}
             </div>
-
-            <div className="hidden sm:flex items-center gap-2 text-xs text-slate-500 font-medium">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block animate-pulse" />
-              <span>Real-Time Warehouse Stock Active</span>
-            </div>
           </div>
         </div>
 
@@ -1043,11 +1038,7 @@ function InsertsContent() {
                   <span className="text-xs text-slate-500 font-medium">Standard packaging: 10 pcs / box</span>
                 </div>
                 <div className="text-right">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                    Available in Stock
-                  </span>
-                  <span className="block text-xs text-slate-500 mt-1">Direct dispatch Gurugram / Delhi-NCR</span>
+                  <span className="block text-xs text-slate-500 font-medium">Direct dispatch Gurugram / Delhi-NCR</span>
                 </div>
               </div>
 

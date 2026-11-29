@@ -490,7 +490,7 @@ export default function DealershipPage() {
                         <input
                           type="text"
                           required
-                          placeholder="e.g. Precision Tools &amp; Hardware Corp."
+                          placeholder="Enter company or dealership name"
                           value={formState.companyName}
                           onChange={(e) => setFormState({ ...formState, companyName: e.target.value })}
                           className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-200/90 text-slate-900 placeholder:text-slate-400 text-xs sm:text-sm focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"
@@ -504,7 +504,7 @@ export default function DealershipPage() {
                         <input
                           type="text"
                           required
-                          placeholder="e.g. Rajesh Sharma (Managing Director)"
+                          placeholder="Enter proprietor or contact person name"
                           value={formState.contactPerson}
                           onChange={(e) => setFormState({ ...formState, contactPerson: e.target.value })}
                           className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-200/90 text-slate-900 placeholder:text-slate-400 text-xs sm:text-sm focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"
@@ -520,7 +520,7 @@ export default function DealershipPage() {
                         <input
                           type="tel"
                           required
-                          placeholder="e.g. +91 98765 43210"
+                          placeholder="Enter WhatsApp or mobile number"
                           value={formState.phone}
                           onChange={(e) => setFormState({ ...formState, phone: e.target.value })}
                           className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-200/90 text-slate-900 placeholder:text-slate-400 text-xs sm:text-sm focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"
@@ -533,7 +533,7 @@ export default function DealershipPage() {
                         </label>
                         <input
                           type="email"
-                          placeholder="e.g. purchase@precisiontools.in"
+                          placeholder="Enter business email address"
                           value={formState.email}
                           onChange={(e) => setFormState({ ...formState, email: e.target.value })}
                           className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-200/90 text-slate-900 placeholder:text-slate-400 text-xs sm:text-sm focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"

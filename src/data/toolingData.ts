@@ -6,7 +6,6 @@
   materials: ('P' | 'M' | 'K' | 'N' | 'S' | 'H')[];
   application: string;
   specs: { label: string; value: string }[];
-  stock: string;
   brand: string;
   image: string;
   highlight?: string;
@@ -63,7 +62,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Hole Dia (D1)', value: '3.81 mm' },
           { label: 'Number of Edges', value: '6 Edges' }
         ],
-        stock: '1,200+ Pcs in Stock (Sector 5 Gurugram)',
         brand: 'LexusTech',
         image: '/lexustec/tnmg-turning.jpg',
         highlight: 'Best Seller for CNC Lathes'
@@ -82,7 +80,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Hole Dia (D1)', value: '5.16 mm' },
           { label: 'Number of Edges', value: '4 Edges' }
         ],
-        stock: '950+ Pcs in Stock (Ready for Dispatch)',
         brand: 'LexusTech',
         image: '/lexustec/cnmg-turning.png',
         highlight: 'Maximum Rigidity'
@@ -101,7 +98,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Hole Dia (D1)', value: '5.16 mm' },
           { label: 'Number of Edges', value: '6 Edges' }
         ],
-        stock: '800+ Pcs in Stock',
         brand: 'LexusTech',
         image: '/lexustec/wnmg-trigon.webp',
         highlight: 'Cost-Effective Trigon'
@@ -120,7 +116,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Surface Finish', value: 'Ra < 0.8 µm' },
           { label: 'Number of Edges', value: '6 Edges' }
         ],
-        stock: '650+ Pcs in Stock',
         brand: 'LexusTech',
         image: '/lexustec/tnmg-turning.jpg'
       }
@@ -157,7 +152,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Included Angle', value: '55° Diamond' },
           { label: 'Tolerance Class', value: 'M (Precision Ground)' }
         ],
-        stock: '750+ Pcs in Stock (Sector 5 Gurugram)',
         brand: 'LexusTech',
         image: '/lexustec/cnmg-turning.png',
         highlight: 'Popular for Shaft Profiling'
@@ -175,7 +169,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Corner Radius (RE)', value: '0.8 mm' },
           { label: 'Included Angle', value: '55° Diamond' }
         ],
-        stock: '600+ Pcs in Stock',
         brand: 'LexusTech',
         image: '/lexustec/cnmg-turning.png'
       },
@@ -193,7 +186,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Included Angle', value: '35° Pointed' },
           { label: 'Accessibility', value: 'Deep Undercut Clearance' }
         ],
-        stock: '480+ Pcs in Stock',
         brand: 'LexusTech',
         image: '/lexustec/cnmg-turning.png',
         highlight: 'Maximum Geometric Clearance'
@@ -231,7 +223,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Insert Type', value: 'WNMG 080408 / 080404' },
           { label: 'Coolant Port', value: 'Axial Through Coolant' }
         ],
-        stock: '85+ Units in Stock (Gurugram Depot)',
         brand: 'LexusTec Industrial',
         image: '/collet-milling.jpg',
         highlight: 'Heavy Clamping Rigidity'
@@ -250,7 +241,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Insert Type', value: 'CCMT 09T304 / 09T308' },
           { label: 'Lead Angle', value: '95° Side Cutting' }
         ],
-        stock: '120+ Units in Stock',
         brand: 'LexusTec Industrial',
         image: '/collet-milling.jpg'
       },
@@ -268,7 +258,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Elastic Modulus', value: '600 GPa (3x Steel)' },
           { label: 'Reach Capability', value: 'Up to 7 x Diameter' }
         ],
-        stock: '35+ Units in Stock',
         brand: 'LexusTec Premium Series',
         image: '/collet-milling.jpg',
         highlight: 'Vibration-Free Overhang'
@@ -306,7 +295,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Chipbreaker Type', value: 'M - General Medium Feed' },
           { label: 'Number of Edges', value: '2 Reversible Edges' }
         ],
-        stock: '1,400+ Pcs in Stock (Sector 5 Gurugram)',
         brand: 'LexusTech',
         image: '/lexustec/mgmn-grooving.png',
         highlight: 'Top Industrial Consumable'
@@ -324,7 +312,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Corner Radius (R)', value: '0.2 mm' },
           { label: 'Scrap Reduction', value: '33% Savings vs 3mm' }
         ],
-        stock: '850+ Pcs in Stock',
         brand: 'LexusTech',
         image: '/lexustec/mgmn-grooving.png'
       },
@@ -341,7 +328,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Compatible Insert', value: 'MGMN 300 Series' },
           { label: 'Max Cut-Off Dia', value: 'Ø65 mm' }
         ],
-        stock: '95+ Units in Stock',
         brand: 'LexusTec Industrial',
         image: '/lexustec/mgmn-grooving.png'
       }
@@ -378,7 +364,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Shoulder Angle', value: '90° True Square' },
           { label: 'Rake Geometry', value: 'High Positive Axial Rake' }
         ],
-        stock: '2,200+ Pcs in Stock (Sector 5 Gurugram)',
         brand: 'LexusTech',
         image: '/lexustec/apmt-milling.png',
         highlight: 'VMC Industry Standard'
@@ -396,7 +381,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Nose Radius (R)', value: '0.8 mm' },
           { label: 'Max Depth of Cut', value: '12.0 mm per pass' }
         ],
-        stock: '1,500+ Pcs in Stock',
         brand: 'LexusTech',
         image: '/lexustec/apmt-milling.png',
         highlight: 'Heavy Depth of Cut'
@@ -415,7 +399,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Flute Count', value: '2 Teeth Indexable' },
           { label: 'Through Coolant', value: 'Yes (Internal Port)' }
         ],
-        stock: '65+ Units in Stock',
         brand: 'LexusTec Industrial',
         image: '/lexustec/apmt-milling.png'
       }
@@ -452,7 +435,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Overall Length (L)', value: '75.0 mm' },
           { label: 'Helix Angle', value: '35° / 38° Differential' }
         ],
-        stock: '350+ Units in Stock (Gurugram Central Depot)',
         brand: 'LexusTec / Hittco Series',
         image: '/lexustec/lexustec-endmills-studio.jpg',
         highlight: 'Top Seller for Die & Mould'
@@ -471,7 +453,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Overall Length (L)', value: '75.0 mm' },
           { label: 'Hardness Capability', value: 'Up to 65 HRC' }
         ],
-        stock: '180+ Units in Stock',
         brand: 'LexusTec Premium',
         image: '/lexustec/lexustec-endmills-actual.jpg',
         highlight: 'Ultra-Hard Material Specialist'
@@ -489,7 +470,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Overall Length (L)', value: '60.0 mm' },
           { label: 'Surface Roughness', value: 'Ra < 0.2 µm Mirror Grade' }
         ],
-        stock: '210+ Units in Stock',
         brand: 'LexusTech',
         image: '/lexustec/lexustec-endmills-studio.jpg'
       }
@@ -526,7 +506,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Insert System', value: 'SPGT 07T308 (Center & Edge)' },
           { label: 'Coolant Design', value: 'Dual Spiral Through-Coolant' }
         ],
-        stock: '45+ Units in Stock (Gurugram Depot)',
         brand: 'LexusTec Industrial',
         image: '/lexustec/inserts-hero-bg.jpg',
         highlight: 'No Pilot Drill Needed'
@@ -544,7 +523,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Corner Radius', value: '0.8 mm' },
           { label: 'Cutting Edges', value: '4 Indexable Positions' }
         ],
-        stock: '900+ Pcs in Stock',
         brand: 'LexusTech',
         image: '/lexustec/inserts-hero-bg.jpg'
       },
@@ -561,7 +539,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Shank Diameter', value: '32 mm' },
           { label: 'Insert Type', value: 'WCMX 050308 Series' }
         ],
-        stock: '30+ Units in Stock',
         brand: 'LexusTec Industrial',
         image: '/lexustec/inserts-hero-bg.jpg'
       }
@@ -598,7 +575,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Tooth Profile', value: 'Fine-Pitch Knuckle Wave' },
           { label: 'Flute Count', value: '4 Flutes' }
         ],
-        stock: '140+ Units in Stock (Authorized Hittco Stockist)',
         brand: 'Hittco Tools Authorized',
         image: '/lexustec/onmu-octagonal.jpg',
         highlight: 'Heavy Shock Resistant'
@@ -616,7 +592,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Cost-Per-Edge', value: 'Lowest in Industry' },
           { label: 'Depth of Cut', value: 'Up to 5.0 mm' }
         ],
-        stock: '800+ Pcs in Stock',
         brand: 'LexusTech',
         image: '/lexustec/onmu-octagonal.jpg',
         highlight: '16 Usable Cutting Edges'
@@ -654,7 +629,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Taper Accuracy', value: '< AT3 (0.002 mm)' },
           { label: 'Balancing Grade', value: 'G2.5 @ 20,000 RPM' }
         ],
-        stock: '95+ Units in Stock (Gurugram Depot)',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg',
         highlight: 'VMC Workshop Essential'
@@ -672,7 +646,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Gauge Length (A)', value: '100 mm Extended' },
           { label: 'Nut Type', value: 'Balanced Mini-Nut / Standard UM' }
         ],
-        stock: '60+ Units in Stock',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg'
       },
@@ -689,7 +662,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Gauge Length', value: '100 mm' },
           { label: 'Max Torque Clamp', value: '180 Nm' }
         ],
-        stock: '35+ Units in Stock',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg'
       }
@@ -726,7 +698,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Elastic Recovery', value: '100% after 10,000 Clamps' },
           { label: 'Hardness', value: 'HRC 44 - 48' }
         ],
-        stock: '2,500+ Pcs in Stock (All Sizes Individual or Set)',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg',
         highlight: '5-Micron Certified Runout'
@@ -743,7 +714,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Clamping Range', value: '1.0 mm to 16.0 mm' },
           { label: 'Concentric Runout', value: '< 0.005 mm' }
         ],
-        stock: '1,800+ Pcs in Stock',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg'
       },
@@ -759,7 +729,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Clamping Range', value: '1.0 mm to 10.0 mm' },
           { label: 'Concentric Runout', value: '< 0.005 mm' }
         ],
-        stock: '1,200+ Pcs in Stock',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg'
       }
@@ -796,7 +765,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Clamping Method', value: 'Dual Hardened Set Screws' },
           { label: 'Pull-Out Prevention', value: '100% Mechanical Lock' }
         ],
-        stock: '55+ Units in Stock (Gurugram Depot)',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg',
         highlight: 'Zero Axial Pullout Guaranteed'
@@ -813,7 +781,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Bore Diameter (D1)', value: '16.0 mm' },
           { label: 'Gauge Length (A)', value: '75 mm Short' }
         ],
-        stock: '70+ Units in Stock',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg'
       },
@@ -829,7 +796,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Bore Diameter', value: '32.0 mm' },
           { label: 'Gauge Length', value: '105 mm' }
         ],
-        stock: '25+ Units in Stock',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg'
       }
@@ -866,7 +832,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Coolant Through', value: 'Yes (With O-Ring Seal)' },
           { label: 'Tensile Strength', value: '> 1,000 MPa Fracture Proof' }
         ],
-        stock: '1,500+ Pcs in Stock (Sector 5 Gurugram)',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg',
         highlight: 'Essential Safety Component'
@@ -884,7 +849,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Torque Capacity', value: 'Up to 170 Nm' },
           { label: 'Finish', value: 'Black Oxide Anti-Corrosion' }
         ],
-        stock: '220+ Units in Stock',
         brand: 'LexusTec Workshop Tools',
         image: '/collet-milling.jpg'
       },
@@ -900,7 +864,6 @@ export const TOOLING_CATEGORIES: Record<string, ToolingCategoryData> = {
           { label: 'Knob Head Angle', value: '45° MAS 403' },
           { label: 'Coolant Through', value: 'Yes (High Pressure Seal)' }
         ],
-        stock: '450+ Pcs in Stock',
         brand: 'LexusTec Precision Toolholding',
         image: '/collet-milling.jpg'
       }

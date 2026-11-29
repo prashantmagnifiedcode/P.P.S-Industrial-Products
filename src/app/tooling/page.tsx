@@ -144,7 +144,7 @@ export default function ToolingOverviewPage() {
                 Authorized Master Stockist:
               </span>
               <span className="text-slate-600">
-                12 core tooling categories with live express stock dispatch Pan India.
+                12 core tooling categories with express dispatch Pan India.
               </span>
             </div>
             <a
@@ -236,7 +236,7 @@ export default function ToolingOverviewPage() {
                   </div>
 
                   <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#007CC2] group-hover:text-[#005688]">
-                    <span>View Specifications &amp; Stock</span>
+                    <span>View Specifications</span>
                     <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
                   </div>
                 </div>

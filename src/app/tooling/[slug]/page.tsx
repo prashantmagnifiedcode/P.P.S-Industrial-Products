@@ -76,7 +76,7 @@ export default function ToolingDetailPage() {
       description: item.name,
       materials: item.materials,
       tolerance: 'ISO Standard',
-      stock: item.stock,
+      stock: '',
       rating: 5,
       inStock: true,
       featured: true,
@@ -232,7 +232,7 @@ export default function ToolingDetailPage() {
                 P.P.S Central Hub (Sector 5 Gurugram):
               </span>
               <span className="text-slate-600">
-                Ready stock available with express dispatch Pan India &amp; Delhi-NCR.
+                Express dispatch Pan India &amp; Delhi-NCR.
               </span>
             </div>
             <a
@@ -262,7 +262,7 @@ export default function ToolingDetailPage() {
               </div>
               <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
                 <ShieldCheck size={14} className="text-[#007CC2]" />
-                <span>Sector 5 Gurugram Verified Warehouse Stock</span>
+                <span>Sector 5 Gurugram Verified Tooling</span>
               </div>
             </div>
 
@@ -440,12 +440,6 @@ export default function ToolingDetailPage() {
                             ))}
                           </div>
                         </div>
-
-                        {/* Stock Status Badge */}
-                        <div className="flex items-center gap-2 pt-2 border-t border-slate-100 text-xs">
-                          <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
-                          <span className="font-bold text-emerald-700 truncate">{item.stock}</span>
-                        </div>
                       </div>
                     </div>
 
@@ -486,7 +480,7 @@ export default function ToolingDetailPage() {
                             description: item.name,
                             materials: item.materials,
                             tolerance: 'ISO Standard',
-                            stock: item.stock,
+                            stock: '',
                             rating: 5,
                             inStock: true,
                             featured: true,
