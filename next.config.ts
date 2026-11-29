@@ -47,6 +47,22 @@ const nextConfig: NextConfig = {
         protocol: 'https',
         hostname: 'choustool.com.tw',
       },
+      {
+        protocol: 'https',
+        hostname: 'i.pinimg.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'd316yk9f1zluhf.cloudfront.net',
+      },
+      {
+        protocol: 'https',
+        hostname: 'encrypted-tbn0.gstatic.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.dpkgroup.in',
+      },
     ],
   },
   async headers() {

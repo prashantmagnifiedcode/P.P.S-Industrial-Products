@@ -3,6 +3,7 @@
 import SiteChrome from '@/components/SiteChrome';
 import HeroSection from '@/components/HeroSection';
 import PartnersSection from '@/components/PartnersSection';
+import TrustedGiantsSection from '@/components/TrustedGiantsSection';
 import SeoContentSection from '@/components/SeoContentSection';
 import AboutSection from '@/components/AboutSection';
 import CuttingInsertsHomeSection from '@/components/CuttingInsertsHomeSection';
@@ -35,6 +36,9 @@ export default function HomePage() {
 
           {/* 2. Authorized Brand Partners: Instant trust building right below hero */}
           <PartnersSection />
+
+          {/* 2b. Trusted by the Manufacturing Giants */}
+          <TrustedGiantsSection />
 
           {/* 3. SEO: H1 + category hub links + FAQ (FAQPage schema) targeting "cutting tools Gurugram" searches */}
           <SeoContentSection />
