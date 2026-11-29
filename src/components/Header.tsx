@@ -59,9 +59,9 @@ const BRAND_PRODUCTS: BrandProductNavItem[] = [
       <Image
         src="/lexustec-logo.png"
         alt="Lexustec Cutting Tools"
-        width={90}
-        height={22}
-        className="h-4.5 w-auto object-contain rounded-2xs max-w-[90px]"
+        width={110}
+        height={28}
+        className="h-6 w-auto object-contain rounded-2xs max-w-[110px]"
       />
     ),
   },
@@ -77,10 +77,10 @@ const BRAND_PRODUCTS: BrandProductNavItem[] = [
       <Image
         src="https://deburringtools.com/wp-content/uploads/2023/12/cp-gratex-logo.png"
         alt="CP GRAT-EX Deburring"
-        width={95}
-        height={22}
+        width={115}
+        height={28}
         unoptimized
-        className="h-4.5 w-auto object-contain max-w-[95px]"
+        className="h-6 w-auto object-contain max-w-[115px]"
       />
     ),
   },
@@ -96,9 +96,9 @@ const BRAND_PRODUCTS: BrandProductNavItem[] = [
       <Image
         src="/pferd-logo.svg"
         alt="PFERD Germany"
-        width={85}
-        height={22}
-        className="h-4.5 w-auto object-contain max-w-[85px]"
+        width={105}
+        height={28}
+        className="h-6 w-auto object-contain max-w-[105px]"
       />
     ),
   },
@@ -114,10 +114,10 @@ const BRAND_PRODUCTS: BrandProductNavItem[] = [
       <Image
         src="/jaldhara-logo.png"
         alt="Jaldhara Small Tools"
-        width={24}
-        height={24}
+        width={28}
+        height={28}
         unoptimized
-        className="h-4.5 w-auto object-contain max-w-[95px]"
+        className="h-6 w-auto object-contain max-w-[105px]"
       />
     ),
   },
@@ -133,9 +133,9 @@ const BRAND_PRODUCTS: BrandProductNavItem[] = [
       <Image
         src="/hittco-logo.png"
         alt="Hittco Tools Ltd"
-        width={85}
-        height={24}
-        className="h-4.5 w-auto object-contain max-w-[85px]"
+        width={105}
+        height={28}
+        className="h-6 w-auto object-contain max-w-[105px]"
       />
     ),
   },
@@ -1083,34 +1083,20 @@ export default function Header({ isScrolled: propIsScrolled }: HeaderProps = {})
                 <div>
                   <div className="flex items-center justify-between mb-2">
                     <span className="text-[11px] font-extrabold text-[#007CC2] uppercase tracking-wider block">
-                      Brand Products (5 Lines)
+                      Brand Products
                     </span>
-                    <span className="text-[10px] font-semibold text-slate-500">Authorized Stockist</span>
                   </div>
-                  <div className="space-y-1.5">
+                  <div className="grid grid-cols-2 gap-2">
                     {BRAND_PRODUCTS.map((brand) => (
                       <Link
                         key={brand.id}
                         href={brand.href}
                         onClick={() => setIsMobileMenuOpen(false)}
-                        className="p-2 rounded-xl bg-slate-50 hover:bg-[#f0f8fc] border border-slate-200/90 hover:border-[#bde2f5] flex items-center justify-between transition-colors"
+                        aria-label={brand.name}
+                        title={brand.name}
+                        className="h-14 px-3 py-2 rounded-xl bg-white hover:bg-[#f0f8fc] border border-slate-200/90 hover:border-[#bde2f5] flex items-center justify-center shadow-2xs transition-colors"
                       >
-                        <div className="flex items-center gap-2.5 min-w-0">
-                          <div className="w-16 h-7 shrink-0 bg-white rounded-md border border-slate-200 flex items-center justify-center p-1">
-                            {brand.logo}
-                          </div>
-                          <div className="min-w-0 text-left">
-                            <div className="text-xs font-bold text-slate-900 truncate">
-                              {brand.name}
-                            </div>
-                            <div className="text-[10px] text-slate-500 truncate">
-                              {brand.category}
-                            </div>
-                          </div>
-                        </div>
-                        <span className={`shrink-0 ml-1.5 px-1.5 py-0.5 rounded text-[8.5px] font-bold uppercase tracking-wider border ${brand.badgeClass}`}>
-                          {brand.badge}
-                        </span>
+                        {brand.logo}
                       </Link>
                     ))}
                   </div>
