@@ -59,17 +59,15 @@ const PARTNERS: Partner[] = [
     url: '/inserts?category=turning',
     isExternal: false,
     renderLogo: () => (
-      <div className="flex items-center justify-center w-full h-11 px-1">
-        <svg viewBox="0 0 200 48" className="h-7 sm:h-8 w-auto max-w-[130px]" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="18,6 30,13 30,27 18,34 6,27 6,13" stroke="#007CC2" strokeWidth="2.5" fill="#f0f8fc" />
-          <circle cx="18" cy="20" r="4" fill="#007CC2" />
-          <text x="38" y="24" fill="#0f172a" fontFamily="system-ui, -apple-system, sans-serif" fontSize="17" fontWeight="900" letterSpacing="1">
-            UNION
-          </text>
-          <text x="39" y="37" fill="#007CC2" fontFamily="system-ui, -apple-system, sans-serif" fontSize="8" fontWeight="800" letterSpacing="2.2">
-            MATERIALS
-          </text>
-        </svg>
+      <div className="flex items-center justify-center w-full h-11 px-2">
+        <Image
+          src="https://choustool.com.tw/wp-content/uploads/2024/07/union-1.png"
+          alt="Union Materials Official Logo"
+          width={160}
+          height={40}
+          unoptimized
+          className="h-7 sm:h-8 w-auto object-contain max-w-[135px]"
+        />
       </div>
     )
   },
@@ -120,17 +118,15 @@ const PARTNERS: Partner[] = [
     url: 'https://www.vargus.com/en/product-lines/shaviv/',
     isExternal: true,
     renderLogo: () => (
-      <div className="flex items-center justify-center w-full h-11 px-1">
-        <svg viewBox="0 0 200 48" className="h-7 sm:h-8 w-auto max-w-[130px]" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M8 33 C10 23, 17 12, 28 8 C25 14, 21 21, 19 31 Z" fill="#007CC2" />
-          <circle cx="28" cy="10" r="3" fill="#f59e0b" />
-          <text x="38" y="24" fill="#0f172a" fontFamily="system-ui, -apple-system, sans-serif" fontSize="17" fontWeight="900" letterSpacing="1">
-            SHAVIV
-          </text>
-          <text x="39" y="37" fill="#64748b" fontFamily="system-ui, -apple-system, sans-serif" fontSize="7.5" fontWeight="800" letterSpacing="2">
-            VARGUS ISRAEL
-          </text>
-        </svg>
+      <div className="flex items-center justify-center w-full h-11 px-2">
+        <Image
+          src="https://cdn.vargus.com/media/2p1hmipc/logo_shaviv-1.png"
+          alt="Shaviv by Vargus Official Logo"
+          width={150}
+          height={40}
+          unoptimized
+          className="h-7 sm:h-8 w-auto object-contain max-w-[135px]"
+        />
       </div>
     )
   },

@@ -39,6 +39,14 @@ const nextConfig: NextConfig = {
         protocol: 'https',
         hostname: 'companieslogo.com',
       },
+      {
+        protocol: 'https',
+        hostname: 'cdn.vargus.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'choustool.com.tw',
+      },
     ],
   },
   async headers() {

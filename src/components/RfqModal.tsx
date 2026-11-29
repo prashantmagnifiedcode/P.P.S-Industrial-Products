@@ -39,8 +39,7 @@ export default function RfqModal() {
     contactPerson: '',
     phone: '',
     email: '',
-    city: 'Gurugram / Manesar Industrial Hub',
-    spindleType: 'VMC (BT40 / BT50 Spindle)',
+    city: '',
     notes: '',
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -92,7 +91,7 @@ export default function RfqModal() {
       ? rfqItems.map(item => `• ${item.sku || item.name} (${quantities[item.id] || 10} pcs)`).join('%0A')
       : 'General Tooling Consultation';
 
-    const text = `Hi P.P.S Industrial Products,%0A%0AI would like to request an official wholesale quotation:%0A%0A*Selected Items:*%0A${itemsSummary}%0A%0A*Company:* ${encodeURIComponent(formData.companyName || 'Not specified')}%0A*Contact:* ${encodeURIComponent(formData.contactPerson || 'Not specified')}%0A*Location:* ${encodeURIComponent(formData.city)}`;
+    const text = `Hi P.P.S Industrial Products,%0A%0AI would like to request an official wholesale quotation:%0A%0A*Selected Items:*%0A${itemsSummary}%0A%0A*Company:* ${encodeURIComponent(formData.companyName || 'Not specified')}%0A*Contact:* ${encodeURIComponent(formData.contactPerson || 'Not specified')}%0A*Location:* ${encodeURIComponent(formData.city || 'Not specified')}`;
     return `https://wa.me/919350509134?text=${text}`;
   };
 
@@ -294,7 +293,7 @@ export default function RfqModal() {
               <div className="space-y-4 pt-2 border-t border-slate-200/80">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-slate-800">
                   <Building2 size={16} className="text-[#007CC2]" />
-                  <span>Procurement &amp; Machine Details</span>
+                  <span>Procurement &amp; Buyer Details</span>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -366,43 +365,20 @@ export default function RfqModal() {
                     </div>
                   </div>
 
-                  <div className="space-y-1">
+                  <div className="space-y-1 sm:col-span-2">
                     <label className="text-xs font-bold text-slate-700 block">
-                      Delivery Industrial Hub
+                      Location Details
                     </label>
                     <div className="relative">
                       <MapPin size={15} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" />
-                      <select
+                      <input
+                        type="text"
+                        placeholder="Enter city, state, or delivery location"
                         value={formData.city}
                         onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                        className="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-900 focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"
-                      >
-                        <option value="Gurugram / Manesar Industrial Hub">Gurugram / Manesar Industrial Hub</option>
-                        <option value="Delhi NCR / Okhla / Mayapuri">Delhi NCR / Okhla / Mayapuri</option>
-                        <option value="Faridabad Industrial Corridor">Faridabad Industrial Corridor</option>
-                        <option value="Pune / Chakan / Bhosari">Pune / Chakan / Bhosari</option>
-                        <option value="Bangalore / Peenya">Bangalore / Peenya</option>
-                        <option value="Chennai / Sriperumbudur">Chennai / Sriperumbudur</option>
-                        <option value="Pan India (All Industrial Hubs)">Pan India (All Industrial Hubs)</option>
-                      </select>
+                        className="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"
+                      />
                     </div>
-                  </div>
-
-                  <div className="space-y-1">
-                    <label className="text-xs font-bold text-slate-700 block">
-                      Machine / Spindle Type
-                    </label>
-                    <select
-                      value={formData.spindleType}
-                      onChange={(e) => setFormData({ ...formData, spindleType: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-900 focus:outline-hidden focus:ring-2 focus:ring-[#007CC2] focus:border-transparent shadow-2xs"
-                    >
-                      <option value="VMC (BT40 / BT50 Spindle)">VMC (BT40 / BT50 Spindle)</option>
-                      <option value="CNC Turning Center (BMT / VDI Turret)">CNC Turning Center (BMT / VDI Turret)</option>
-                      <option value="Swiss Type Automatic Lathe">Swiss Type Automatic Lathe</option>
-                      <option value="Surface / Cylindrical Grinding">Surface / Cylindrical Grinding</option>
-                      <option value="Conventional Toolroom Machinery">Conventional Toolroom Machinery</option>
-                    </select>
                   </div>
                 </div>
 
