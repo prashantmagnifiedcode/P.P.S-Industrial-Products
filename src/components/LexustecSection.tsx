@@ -106,9 +106,9 @@ export default function LexustecSection() {
               <Image
                 src="/lexustec-logo-white.png"
                 alt="Lexustec Cutting Tools (lexustec.com)"
-                width={280}
-                height={90}
-                className="h-9 sm:h-14 w-auto object-contain drop-shadow-[0_4px_25px_rgba(0,0,0,0.35)]"
+                width={320}
+                height={102}
+                className="h-14 sm:h-16 md:h-20 w-auto object-contain drop-shadow-[0_4px_25px_rgba(0,0,0,0.35)]"
               />
             </a>
           </div>

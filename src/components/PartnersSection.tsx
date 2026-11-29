@@ -21,13 +21,13 @@ const PARTNERS: Partner[] = [
     url: '#lexustec',
     isExternal: false,
     renderLogo: () => (
-      <div className="flex items-center justify-center w-full h-11 px-2">
+      <div className="flex items-center justify-center w-full h-12 sm:h-13 px-1">
         <Image
           src="/lexustec-logo.png"
           alt="Lexustec Cutting Tools Official Logo"
-          width={140}
-          height={35}
-          className="h-7 sm:h-8 w-auto object-contain max-w-[130px]"
+          width={160}
+          height={45}
+          className="h-10 sm:h-11 w-auto object-contain max-w-[150px]"
         />
       </div>
     )
